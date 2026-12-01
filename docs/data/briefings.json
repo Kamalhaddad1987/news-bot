@@ -1,6 +1,171 @@
 {
  "briefings": [
   {
+   "id": "2026-12-01-midday",
+   "kind": "midday",
+   "title": "Midday brief",
+   "created": "2026-12-01T18:25:12Z",
+   "since": "2026-12-01T13:30:00Z",
+   "summary": null,
+   "groups": {
+    "AI chips": [
+     {
+      "id": "aade621ce274d212",
+      "ticker": "NVDA",
+      "title": "AI stocks outlook for 2027 as Nvidia’s Jensen Huang faces questions on Capitol Hill",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTI1d09PSVFEV0lHdXVMNjFLQi14c0xMaFVvUjJKdi1ia1h2UzFvZXJ4MXE0NWtKRVkzemFGMURSOVZ2NEg0WGJyVy11bEpGUXozTmxBU1dzWXdOTmFfNDc2cmxPU3d5WDVoa1E2MkdpeW1Za1FYa0dtV0dtbU1VWF9zYnFnd1BMMVd0emVlNTJBamVMMWRLV29CMTY1bkFUaFdVeHZZYWpITmREUEVZcnZBYzZBLWpO?oc=5",
+      "source": "investingLive",
+      "score": 87,
+      "tier": "major",
+      "category": "guidance"
+     },
+     {
+      "id": "4a5cacbab801efb6",
+      "ticker": "NVDA",
+      "title": "Nvidia’s Stock Rose 31% After Jensen Huang Was Reinstated as CEO. Here’s Why It’s Still Undervalued.",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRU9VdGh0bm5uSXRxUG1jWUlQTHpGZHBMZjhBaUVoeUI4bC1FU2YtZ0ptZ0c0TGFXcmVlRmtrQ1lDejJmYmJNR3htYm5qNUdwbXBLZ3JOLW9PYWtQRzRYMnVwTzVWVFRITWtMOVA0X1pucDY3VjVhSGY4OXVVNEZoUHlvSkxzRGhodHJOMTRZN1hCclluRDhoM0F4NlBrZ2pwc3F2VmdWQ0Ffck1hRGdqcXBrakFzZ0xjbWFFZExHVG9Oc3JSTDZPVzVqNFNpX0tLVjVWXzhodw?oc=5",
+      "source": "The Motley Fool",
+      "score": 81,
+      "tier": "major",
+      "category": "leadership"
+     },
+     {
+      "id": "a25e2437472961b6",
+      "ticker": "TSM",
+      "title": "TSMC (TSM) Stock Forecast: June Revenue Up 68%, Q2 Earnings Tomorrow; Is $438 the Next Stop?",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ1JnUDhUX2U1ZXlyTk1ZZlJZQUlCanB0VnhQVTE2RktleVdTd2Z5a2JxS25KZGJuYTIzc1duU2lvVkZXMU16WlVSRzB3a2tkQW11czBQUF80VFdJX1pQM2tBelY1akNLaEZlbXF3QVJ5eVNKNGM2TWh1S3ByREV5TDBmUmRTT05kSDNxMXhaZVhDSEhOYXc4WjRJVm9CN0xaLTVQbW1RLWR5WXhzb1RhZ0dFRFdCM3ltVmx3dy1VQ3JqSFlnMjU0ejFGN2V1cWNa?oc=5",
+      "source": "TradingKey",
+      "score": 78,
+      "tier": "major",
+      "category": "guidance"
+     }
+    ],
+    "AI software & cloud": [
+     {
+      "id": "a8013ab088e9fb70",
+      "ticker": "NOW",
+      "title": "ServiceNow expands AWS partnership to help companies govern AI agents",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTERvdXd0OW1sRk91QlIzWTBTbTFJM1hRV09VODEzRzl4cGRLUEFzNTdFeGV1dV9kMFlWblhzalpKUnpsZlRkajV3aHdyUm5oSW9rMWo4ZDZxcVhENnpaNVBzb0haY2RObjR4UDBIaWlsUnppS210UFdTYlZ4akpMWTV6dGVwZ2luRUFrbzgtdFVGRXo1NUIzc1RUb01nOE5GYXpQanVTQ1dnMjR1WWQ4cTFySllzVFRsMVZ6c0lEQ0xqcTdCNzVMdUE0NDY?oc=5",
+      "source": "TradingView",
+      "score": 84,
+      "tier": "major",
+      "category": "deals"
+     },
+     {
+      "id": "ce254a8a053fdc60",
+      "ticker": "PLTR",
+      "title": "Palantir Announces Five-Year AI Manufacturing Partnership with FIS",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWUV3NmJiSk55R1dxRUozWTBiRndkUzFFeUhhNUhIZHRYeEplUDlnN2lVRjdoeURBU0JOUVNXU09yaW5ITkRqbzJEMk1PYkJQNWJ5U2xFb3V2SXRtVnF1Q2VYMWNHTHc0cDdzME55djh4LWVpeExOa2Jxa3B6TTdya0xTcm12R3VlQ1V5eGdwSWxUUQ?oc=5",
+      "source": "Unite.AI",
+      "score": 78,
+      "tier": "major",
+      "category": "deals"
+     },
+     {
+      "id": "54c40276721f5915",
+      "ticker": "NOW",
+      "title": "ServiceNow announces expanded partnership with AWS",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVTdkOEVGMVNTWkdXY0k0d0hUMTNGYWJZQlFNVUwxWnBSN0lKSjRIN0FDM0J3WmQ4d1FNUnR6OHVaUmlzd2VmN0NwbGNrU0xHUlA3S1R4WUROUkZoYzU3MXdsNkV3anNobWZham1PeVhsbHNYaGxRQ0ZjeWhHQjJicW01ajRacGNIc216MzEwNUVWZGhQWXZxUzBSdWxHLUUtalE?oc=5",
+      "source": "TipRanks",
+      "score": 78,
+      "tier": "major",
+      "category": "deals"
+     },
+     {
+      "id": "bd09465fe66b564c",
+      "ticker": "NOW",
+      "title": "ServiceNow expands AWS partnership as stock falls 1.3%",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlpiMWxaeFFuR0V2TmJrclpBaEc0dFQ2d3hYeXdmQnY0WHo0Z01oRk9fcFhlVjBpNE5sWnNoaElEbXcyMnE4eWw4Q3V1WTc1eGVUNlhtVmI4TjJRdExiUVNWWkUwdzZjd2VlNVlqOGstbHhZU0FkbUsxOGFUS1ltM3JJQ0R1eE9CLTJVcjFXUDByTkxrT01yNg?oc=5",
+      "source": "Traders Union",
+      "score": 78,
+      "tier": "major",
+      "category": "deals"
+     }
+    ],
+    "Tesla & SpaceX": [
+     {
+      "id": "43443632911e64ce",
+      "ticker": "SPCX",
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFlnZ21WWjE5R2xDUE9HeW1lVnFGeDNhTTNsdVlSSkEtZFA4MnpqUXdCbktDZzJhSGl1OU1Ia2NLUWxTSXoxSlMzSURHZ3ZGTEhMLUdlWUFEMV8wUEV0YUxZZ1k1UVNLd2ZBaEhKSE5BcE9BdnBld29HbGpRaGdvMWRmODl2ajAxS3NXUm84SllHeXlHa2ZxazBQeEo3dXZGcUtlRW1tb2ZyRC14c1dfWFpxVHExaXRwSTc0?oc=5",
+      "source": "NVIDIA Newsroom",
+      "score": 81,
+      "tier": "major",
+      "category": "deals"
+     }
+    ],
+    "Big Tech": [
+     {
+      "id": "f8a4bd098f1df087",
+      "ticker": "AMZN",
+      "title": "Amazon Plans $13 Billion Convertible Notes Offering Due 2030",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGVhMWtnLXdEUTV0d2FURDlCeWo1MEltS2Y1TUlMVmdTSlVBT0xNV2MyZ2huaGg0MWVvOE1iekg5QW5xT2ViWDNlb01abVNRYVZjN0RhaWlCdEdmT2V5R1RqS1RiZllfVWR5cFZJV0pDUjd2ZVhoS0xXVXV5VFBtNUNydWdQSlRhX3JsS1dTR2FrY09QVzBqcDQ2YUlpTWsxOV9WaWI1c3JYbjk1TllNaEJR?oc=5",
+      "source": "marketscreener.com",
+      "score": 79,
+      "tier": "major",
+      "category": "capital"
+     },
+     {
+      "id": "8a0132825d333e9b",
+      "ticker": "GOOGL",
+      "title": "Strong Revenue Beats and Gemini AI Integration Improved Alphabet’s (GOOGL) Growth Outlook",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strong-revenue-beats-gemini-ai-175032842.html?.tsrc=rss",
+      "source": "News",
+      "score": 78,
+      "tier": "major",
+      "category": "guidance"
+     }
+    ]
+   },
+   "movers": [
+    {
+     "ticker": "RGTI",
+     "change_pct": 9.92,
+     "price": 9.79
+    },
+    {
+     "ticker": "QBTS",
+     "change_pct": 8.99,
+     "price": 8.85
+    },
+    {
+     "ticker": "AMD",
+     "change_pct": 7.41,
+     "price": 459.47
+    },
+    {
+     "ticker": "OKLO",
+     "change_pct": 7.19,
+     "price": 23.2
+    },
+    {
+     "ticker": "PLTR",
+     "change_pct": 6.82,
+     "price": 179.87
+    },
+    {
+     "ticker": "IONQ",
+     "change_pct": 6.59,
+     "price": 27.99
+    },
+    {
+     "ticker": "AVGO",
+     "change_pct": 6.13,
+     "price": 344.19
+    },
+    {
+     "ticker": "CEG",
+     "change_pct": 4.05,
+     "price": 249.4
+    }
+   ],
+   "filings": [],
+   "counts": {
+    "stories": 876,
+    "major": 106
+   }
+  },
+  {
    "id": "2026-12-01-morning",
    "kind": "morning",
    "title": "Morning brief",
@@ -4722,173 +4887,6 @@
    "counts": {
     "stories": 731,
     "major": 129
-   }
-  },
-  {
-   "id": "2026-11-13-close",
-   "kind": "close",
-   "title": "Closing brief",
-   "created": "2026-11-13T21:14:11Z",
-   "since": "2026-11-13T17:30:00Z",
-   "summary": null,
-   "groups": {
-    "Big Tech": [
-     {
-      "id": "f3626510421f1687",
-      "ticker": "MSFT",
-      "title": "Microsoft apologizes for outage affecting Outlook, Teams, and Microsoft 365",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNOUFLeTVSYmJJcjdPektYY2VhRy1FaWRodWRUU0ZCaVVXNGJsc3ZRZ0Z2aUJjMG9sNFJ5Qk9LR2M1LWpSNkQ0dEt2elVKYnVtbDdkWVQtajRreEFXTzgxMXotcVMtR2xsSnZSWDJkS2N3MFk5d2pYNjktUVNidVBsWFRXOElWeHJvMGFPMG1nNGR5a1Z2ZF81TklUUFNTVFM4anE5ZFRYbUpRLW1VeVlnNXhmS1BzSzBNajczMm95SHZiM0NkSWxzM3hYNFlaaTNEeWNtUVVYc0xGaFZWUU5hcWh1MURWeEFZTkVoV1UxZmxrNDd6NjVFMTNQMVhnQWhGNzNncUREQnk5Q1UyU29wOWFzLXBZeURmUW1iYW55RjhoT1hBMUE?oc=5",
-      "source": "Windows Central",
-      "score": 90,
-      "tier": "major",
-      "category": "guidance"
-     },
-     {
-      "id": "9d184fec97b65daa",
-      "ticker": "MSFT",
-      "title": "Microsoft Outlook Has Us All in a Chokehold, Apparently",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01Z3FNRlZ2QUlBUjUyQXB4Wk1RRktpN2hVRGwzZ2FKVTIwOGd3cncycDBOOVY2dU9heERuVjQtN0dhd1UtNDRXODFBYlU3ZkJ6eThxd1NUVjlsc2JlZ2Y1U0ptRjhTZ0dNMURzZ3JnMkxlc0RGRnVBMDV3?oc=5",
-      "source": "Barron's",
-      "score": 78,
-      "tier": "major",
-      "category": "guidance"
-     },
-     {
-      "id": "f4912a9137f3d481",
-      "ticker": "MSFT",
-      "title": "Microsoft Outlook, Teams outage eases after over a day; recovery timeline uncertain",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOQm5IRTJURXFEMm1NR3otS3gwbFcwU3FMNHpBSHo2a0M4MDV1RzZXeGRnRXA2SXRXczZDYnZMZjhlZW5iZm05aS1qV3JpMU5wN1l0N3p6YlRqVU83YWNEcm8tQTZNRmg5eG05YVlldTM1VDFUMURTTXM2ZTNUY09lZk1RMEJ6d1dTZVRtcmdwTnRUS0F2cGlBMTc2aUdqbElEWEFfTEdMcmtqb3BZQ0xpVjFmRnlWdW1MNUVXODhZQkVSZ1d1QXRRVDUxNC1FQnVpRDRDcDBETmRfV1cyUDRKaUw5YUxzMXNBZTdvanlxMjR5dHdYQXBJaTh1XzZSQm1TVWhjTnQxeXhxVV9o?oc=5",
-      "source": "Central Oregon Daily",
-      "score": 78,
-      "tier": "major",
-      "category": "guidance"
-     },
-     {
-      "id": "de982691ce938f6f",
-      "ticker": "MSFT",
-      "title": "Microsoft’s massive Outlook outage might be over",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TSVRGYVNXOVAzaVNzdTAtX0NxUWJyQjZfQlZ1LTJWazdpRjNKeGpOSFVQWnNBQ2VfM25VMjk4SlRBRGlPelRqdmN4akQwZ0czWGxnbllQc29aTW5lUlhIVlhIRkpIeHA3R2REdlV6WnlJZkNQOUE?oc=5",
-      "source": "The Verge",
-      "score": 78,
-      "tier": "major",
-      "category": "guidance"
-     }
-    ],
-    "Tesla & SpaceX": [
-     {
-      "id": "f6cea49ea45b034a",
-      "ticker": "TSLA",
-      "title": "SpaceX’s Big Day: A Historic Starship Launch, a Tesla Merger Under Scrutiny, and a $74 Billion AI Bet",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWDZJMHVySTJIZTlCX3hmeHIxWEJCQTZUblRPU0poOENiY0xsVEgxSkt4UEh5Zm9qc2pJcmRsZWtWT0lpYXM3aDVUZEw1d2JQMGZiYjhISUE5V0Ezc0owLWhSY281cVp6bjRFV3VybHZKaDRPc1hBaXVsV01yVlNpajgwSXRSbEx1M0twS0J4akZBX0FyZ0tNMm1kTS1LenB1UXdUMnZkRGwtc2NEWGU3U0J5S0dzazFkbnh2U05hYWxVem5iRFQ5UGpiMjhWQnZzS0R0cndR?oc=5",
-      "source": "The Motley Fool",
-      "score": 84,
-      "tier": "major",
-      "category": "deals"
-     },
-     {
-      "id": "2b11b9e92d832b52",
-      "ticker": "SPCX",
-      "title": "SpaceX’s Big Day: A Historic Starship Launch, a Tesla Merger Under Scrutiny, and a $74 Billion AI Bet",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWDZJMHVySTJIZTlCX3hmeHIxWEJCQTZUblRPU0poOENiY0xsVEgxSkt4UEh5Zm9qc2pJcmRsZWtWT0lpYXM3aDVUZEw1d2JQMGZiYjhISUE5V0Ezc0owLWhSY281cVp6bjRFV3VybHZKaDRPc1hBaXVsV01yVlNpajgwSXRSbEx1M0twS0J4akZBX0FyZ0tNMm1kTS1LenB1UXdUMnZkRGwtc2NEWGU3U0J5S0dzazFkbnh2U05hYWxVem5iRFQ5UGpiMjhWQnZzS0R0cndR?oc=5",
-      "source": "The Motley Fool",
-      "score": 84,
-      "tier": "major",
-      "category": "deals"
-     },
-     {
-      "id": "d71570ca567bb5c8",
-      "ticker": "TSLA",
-      "title": "America's Greatest Opportunities: The Earnings Gap That Put Tesla Stock At Ludicrous Speed",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNajU4VEdXY0RXNUVhSDhROGxVWFZEWmloNGtfR2M4SkhRa1hKd1NWSjhWOE41MjFNalp3MUlHcjhPZGVGS3dNVDFDUUNEWkVvMHhSQVdyNTZYbHhQdnJpN3lVWXhvYTRYOHZxNFctZWw2Y2lMMld1MUVQU2p1T2VmWWpPbEwxX0Q2WjhMNWZGb0VHWlU?oc=5",
-      "source": "Investor's Business Daily",
-      "score": 78,
-      "tier": "major",
-      "category": "earnings"
-     }
-    ],
-    "Quantum computing": [
-     {
-      "id": "e8cd667fc3234d63",
-      "ticker": "QBTS",
-      "title": "D-Wave Quantum: A 21% Revenue Gain, a 19% Bookings Dip and a Loss Four Cents Wider Than Forecast",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSFJWTkZuMVpOTW52RG0wNXU3S0szNzdLU2hPVzRCVHFRb2R2Ynh3WFFnQjNjbmFQM1JpbG92a1N2WlAtbHlUU3AwYVduX1pfUm5Wa2d6T3ZJVmVBWHhxWkh6d0g5czZNTDVTWW5ZNHBLalVyLUVkRFRrUWpNclVhaU9yVUdwV25BOUNJUTdnVTRCRngwVGxzZDh5R2dXMDRTUl9NOGFtLVBRMEwzNnRTM3VWZWhpTXc2QVVrTjhHanNTSE9RMk1wam5qS0poeG9OZmx2QlB1RldnZW95NDZLdUJrREVzeWN4WXJCM25JS2VfcG1xSWtR?oc=5",
-      "source": "ad-hoc-news.de",
-      "score": 78,
-      "tier": "major",
-      "category": "guidance"
-     }
-    ],
-    "AI chips": [
-     {
-      "id": "94fc587d446b0bf3",
-      "ticker": "NVDA",
-      "title": "Arm Stock Took a Hit Because Investors Fear Nvidia Might Poach Its CEO. Is It Time to Sell?",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOVZUTkhxUUdDcXpKNGVObFZieVZnSUtZUGwwUFgxNDBQcVlWWU1FRUVJR3M1NEItMEN5MWJtWThTVEsyTVpvWFF5SjFGcV9naDdoYzhDUWlRUUkybDloX2tNZDlPd0pUcnRrSlc0OWxTYnk2RkdSbVBuSWhYX2Z6bVhabmxVZlJXeTZOVER0eGNKMEREbmZodGwtSTluR3VsN0V4Q3FIOTBMMkV2S3ZQd1RPXzVwRkx5eXFoM0wzZERXdy1GbzN4aGoxRTk?oc=5",
-      "source": "The Motley Fool",
-      "score": 78,
-      "tier": "major",
-      "category": "leadership"
-     }
-    ],
-    "AI energy": [
-     {
-      "id": "cd8128b4ef99f0f1",
-      "ticker": "VST",
-      "title": "Vistra Holds Steady on Growth Outlook After Texas Election Shakes Shares",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQk42UW5OcUZLaV8zNDBjQi11N2xkTUxhWUFzYllUekNKQXVaSjYyYkhEdFhnRmt3d3lMeEFpenQ5bndscXI3S2tTR2VRM0JMNFF1NGpBRXVvcDVlRGR6VzZzOXJtZnNFdUk4ZnlNa1BsNWFoQlVYdHJIVU5MVWJqdjRsdnAtd2t4eGtxTU1BVVRnQQ?oc=5",
-      "source": "Hart Energy",
-      "score": 78,
-      "tier": "major",
-      "category": "guidance"
-     }
-    ]
-   },
-   "movers": [
-    {
-     "ticker": "AMD",
-     "change_pct": -8.75,
-     "price": 534.06
-    },
-    {
-     "ticker": "RGTI",
-     "change_pct": -6.87,
-     "price": 9.62
-    },
-    {
-     "ticker": "IONQ",
-     "change_pct": -6.48,
-     "price": 28.86
-    },
-    {
-     "ticker": "AVGO",
-     "change_pct": -4.76,
-     "price": 347.01
-    },
-    {
-     "ticker": "META",
-     "change_pct": 2.9,
-     "price": 641.69
-    },
-    {
-     "ticker": "QBTS",
-     "change_pct": -2.85,
-     "price": 9.56
-    },
-    {
-     "ticker": "OKLO",
-     "change_pct": -2.11,
-     "price": 23.93
-    },
-    {
-     "ticker": "PLTR",
-     "change_pct": -2.09,
-     "price": 167.99
-    }
-   ],
-   "filings": [],
-   "counts": {
-    "stories": 563,
-    "major": 124
    }
   }
  ]
