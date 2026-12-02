@@ -1,6 +1,927 @@
 {
  "items": [
   {
+   "id": "8dc70c33ae6cb6dc",
+   "ticker": "PLTR",
+   "kind": "news",
+   "title": "Palantir Stock Nearly Flat Over a Year: Is PLTR Worth Buying Now?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nearly-flat-over-171300735.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T17:13:00Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_software",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "81604519b3cf5a0a",
+   "ticker": "RGTI",
+   "kind": "news",
+   "title": "Rigetti Computing (RGTI) Invests $15 Million In Quantum Error Correction",
+   "url": "https://finance.yahoo.com/technology/ai/articles/rigetti-computing-rgti-invests-15-181432335.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T18:14:32Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "quantum",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "02ce4c1a7e14ac92",
+   "ticker": "AMD",
+   "kind": "news",
+   "title": "Could You Have Seen AMD Stock's Run Coming?",
+   "url": "https://www.trefis.com/stock/amd/articles/630689/could-you-have-seen-amd-stock-s-run-coming/2026-12-02?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T18:16:52Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "a9803cfd46daf8f1",
+   "ticker": "AAPL",
+   "kind": "news",
+   "title": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027.",
+   "url": "https://www.fool.com/investing/2026/12/02/not-nvidia-not-apple-this-is-my-top-magnificent-seven-stock-for-2027/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T18:20:01Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "3bb8a863d314a6a0",
+   "ticker": "CEG",
+   "kind": "news",
+   "title": "What Just Happened To Constellation Energy Stock?",
+   "url": "https://www.trefis.com/stock/ceg/articles/630688/what-just-happened-to-constellation-energy-stock/2026-12-02?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T18:25:24Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_energy",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "5c2ccf8337fec5af",
+   "ticker": "ORCL",
+   "kind": "news",
+   "title": "History Says Steer Clear of Oracle Stock in December",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/history-says-steer-clear-oracle-184146364.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T18:41:46Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_software",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "210b66144f4974da",
+   "ticker": "AMZN",
+   "kind": "news",
+   "title": "Amazon Taps $13 Billion in Convertible Debt as Zoltan Pozsar Warns AI Boom Is Financing Its Own Collapse",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63807315/zoltan-pozsar-ai-debt-collapse?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T19:00:10Z",
+   "score": 70,
+   "tier": "major",
+   "category": "capital",
+   "reasons": [
+    "Capital & dilution"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 70
+  },
+  {
+   "id": "064d538270292b87",
+   "ticker": "GOOGL",
+   "kind": "news",
+   "title": "Google rolls out faster voice and translation models ahead of smart glasses launch",
+   "url": "https://finance.yahoo.com/technology/article/google-rolls-out-faster-voice-and-translation-models-ahead-of-smart-glasses-launch-190719860.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T19:07:19Z",
+   "score": 40,
+   "tier": "notable",
+   "category": "product",
+   "reasons": [
+    "Products & AI"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 40
+  },
+  {
+   "id": "bdd74a498006eb9c",
+   "ticker": "PLTR",
+   "kind": "news",
+   "title": "AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ai-partnership-altering-investment-case-191518013.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T19:15:18Z",
+   "score": 75,
+   "tier": "major",
+   "category": "deals",
+   "reasons": [
+    "Deals & M&A"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_software",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 75
+  },
+  {
+   "id": "99cc608a1fe92676",
+   "ticker": "MSFT",
+   "kind": "news",
+   "title": "Microsoft (MSFT) Is Under Fresh Pressure In AI Office Software",
+   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-under-fresh-pressure-191547394.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T19:15:47Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "ea2f50cc78abcac5",
+   "ticker": "AVGO",
+   "kind": "news",
+   "title": "What to Watch When Broadcom Reports on Dec. 9",
+   "url": "https://www.fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T19:21:02Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "8459c048de4e447f",
+   "ticker": "SPCX",
+   "kind": "news",
+   "title": "SpaceX, Anthropic Mega IPOs Usher in Rise of Retail Investors",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-anthropic-mega-ipos-usher-192613243.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T19:26:13Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "musk",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "3b5b8f846e8c2da6",
+   "ticker": "ORCL",
+   "kind": "news",
+   "title": "Oracle Fails to Get Suit Alleging It Misled Bondholders Tossed",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-fails-suit-alleging-misled-193214805.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T19:32:14Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_software",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "1a24b3b70a07ada0",
+   "ticker": "TSLA",
+   "kind": "news",
+   "title": "A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way",
+   "url": "https://www.fool.com/investing/2026/12/02/spacex-tesla-merger-coming-soon-biggest-hurdles-standing-in-its-way/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T19:36:26Z",
+   "score": 75,
+   "tier": "major",
+   "category": "deals",
+   "reasons": [
+    "Deals & M&A"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "musk",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 75
+  },
+  {
+   "id": "05a7d8bf03d38107",
+   "ticker": "SPCX",
+   "kind": "news",
+   "title": "A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way",
+   "url": "https://www.fool.com/investing/2026/12/02/spacex-tesla-merger-coming-soon-biggest-hurdles-standing-in-its-way/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T19:36:26Z",
+   "score": 75,
+   "tier": "major",
+   "category": "deals",
+   "reasons": [
+    "Deals & M&A"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "musk",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 75
+  },
+  {
+   "id": "e60d4a3b06f0b680",
+   "ticker": "GOOGL",
+   "kind": "news",
+   "title": "Meta nears AI chip deals worth tens of billions with Crux AI, Google",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-nears-ai-chip-deals-194825234.html?.tsrc=rss",
+   "source": "report",
+   "published": "2026-12-02T19:48:25Z",
+   "score": 40,
+   "tier": "notable",
+   "category": "product",
+   "reasons": [
+    "Products & AI"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "report"
+   ],
+   "base_score": 40
+  },
+  {
+   "id": "8d5844765c9d4756",
+   "ticker": "META",
+   "kind": "news",
+   "title": "Meta nears AI chip deals worth tens of billions with Crux AI, Google",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-nears-ai-chip-deals-194825234.html?.tsrc=rss",
+   "source": "report",
+   "published": "2026-12-02T19:48:25Z",
+   "score": 40,
+   "tier": "notable",
+   "category": "product",
+   "reasons": [
+    "Products & AI"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "report"
+   ],
+   "base_score": 40
+  },
+  {
+   "id": "7a3275c29dea915c",
+   "ticker": "AVGO",
+   "kind": "news",
+   "title": "Broadcom's Custom Chip Ramp Seen Driving Upside to Results and Outlook, Oppenheimer Says",
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-apos-custom-chip-ramp-195018973.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T19:50:18Z",
+   "score": 78,
+   "tier": "major",
+   "category": "guidance",
+   "reasons": [
+    "Guidance",
+    "Products & AI"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 78
+  },
+  {
+   "id": "b739a65f676a1a1f",
+   "ticker": "TSLA",
+   "kind": "news",
+   "title": "Tesla Could Use Intel AI Chips for Its Self-Driving Cars and Robots",
+   "url": "https://beincrypto.com/tesla-intel-talks-custom-ai-chips/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T19:55:28Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "musk",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "a813e87ade717255",
+   "ticker": "PLTR",
+   "kind": "news",
+   "title": "Palantir Technologies (PLTR) Wins Fresh Analyst Backing, Is The Stock Fully Valued?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-wins-fresh-200957690.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:09:57Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_software",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "3fb6d9cf8429ae94",
+   "ticker": "GOOGL",
+   "kind": "news",
+   "title": "Google Overtook Anthropic in AI Model Spending on OpenRouter “for the First Time in 2026.” That’s Great News for Alphabet",
+   "url": "https://www.tikr.com/blog/google-overtook-anthropic-in-ai-model-spending-on-openrouter-for-the-first-time-in-2026-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261202-fvp9qgch&.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:16:17Z",
+   "score": 40,
+   "tier": "notable",
+   "category": "product",
+   "reasons": [
+    "Products & AI"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 40
+  },
+  {
+   "id": "854068552fe17313",
+   "ticker": "PLTR",
+   "kind": "news",
+   "title": "Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/02/datadog-vs-palantir-technologies-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:20:02Z",
+   "score": 0,
+   "tier": "muted",
+   "category": "noise",
+   "reasons": [
+    "noise: better buy"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_software",
+   "base_score": 0
+  },
+  {
+   "id": "86fc63af18ae25d3",
+   "ticker": "SPCX",
+   "kind": "news",
+   "title": "Here's What a $1,000 Investment in SpaceX Stock Could Be Worth in 2030",
+   "url": "https://www.fool.com/investing/2026/12/02/what-usd1-000-investment-spacex-stock-could-be-worth-in-2030/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:22:02Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "musk",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "63ac754e08342a43",
+   "ticker": "AAPL",
+   "kind": "news",
+   "title": "Tim Cook on Warren Buffett: “He Believed in Apple When Others Didn’t”",
+   "url": "https://247wallst.com/investing/2026/12/02/tim-cook-on-warren-buffett-he-believed-in-apple-when-others-didnt/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:22:33Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "bdda5c361d4e4fd8",
+   "ticker": "GOOGL",
+   "kind": "news",
+   "title": "Meta Eyes Massive Google TPU Capacity Through Crux AI And Google Cloud: Report",
+   "url": "https://stocktwits.com/news-articles/markets/equity/meta-eyes-massive-google-tpu-capacity-through-crux-ai-and-google-cloud-report/cN5TubMR9qb?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:26:12Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "cb7bc5d4b79d3759",
+   "ticker": "META",
+   "kind": "news",
+   "title": "Meta Eyes Massive Google TPU Capacity Through Crux AI And Google Cloud: Report",
+   "url": "https://stocktwits.com/news-articles/markets/equity/meta-eyes-massive-google-tpu-capacity-through-crux-ai-and-google-cloud-report/cN5TubMR9qb?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:26:12Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "0becbddb5a869e00",
+   "ticker": "TSM",
+   "kind": "news",
+   "title": "Does TSMC Have “One of the Best Moats of All Time”? Its Gross Margin Is the Test",
+   "url": "https://www.tikr.com/blog/does-tsmc-have-one-of-the-best-moats-of-all-time-its-gross-margin-is-the-test?ref=yahoofinance&tlnk=yf-261202-68rhqr9f&.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:35:48Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "bb09031cb6e92af7",
+   "ticker": "GOOGL",
+   "kind": "news",
+   "title": "Warren Buffett's Google Lesson: Great Stocks Often Look \"Overvalued\"",
+   "url": "https://www.fool.com/investing/2026/12/02/warren-buffett-s-google-lesson-great-stocks-often-look-overvalued/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:40:02Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "a6a0bebc21369a48",
+   "ticker": "AVGO",
+   "kind": "news",
+   "title": "Broadcom Poised for Quarterly Beat Amid Robust AI Demand, Oppenheimer Says",
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-poised-quarterly-beat-amid-204343383.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:43:43Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "e94699ca3e55584f",
+   "ticker": "SPCX",
+   "kind": "news",
+   "title": "SpaceX Is Building “Something Truly Extraordinary” in Louisiana. That’s Another Long-Dated Bill for SpaceX",
+   "url": "https://www.tikr.com/blog/spacex-is-building-something-truly-extraordinary-in-louisiana-thats-another-long-dated-bill-for-spacex?ref=yahoofinance&tlnk=yf-261202-m9m74386&.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:44:51Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "musk",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "d8f57502c15d5417",
+   "ticker": "TSLA",
+   "kind": "news",
+   "title": "Investors Watch For Tesla, SpaceX Merger",
+   "url": "https://finance.yahoo.com/video/investors-watch-tesla-spacex-merger-204934360.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:49:34Z",
+   "score": 75,
+   "tier": "major",
+   "category": "deals",
+   "reasons": [
+    "Deals & M&A"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "musk",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 75
+  },
+  {
+   "id": "05c381d681ddd695",
+   "ticker": "SPCX",
+   "kind": "news",
+   "title": "Investors Watch For Tesla, SpaceX Merger",
+   "url": "https://finance.yahoo.com/video/investors-watch-tesla-spacex-merger-204934360.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:49:34Z",
+   "score": 75,
+   "tier": "major",
+   "category": "deals",
+   "reasons": [
+    "Deals & M&A"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "musk",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 75
+  },
+  {
+   "id": "152c0fb0e39dde51",
+   "ticker": "TSM",
+   "kind": "news",
+   "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/02/qualcomm-vs-taiwan-semiconductor-manufacturing-which-chip-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T20:50:02Z",
+   "score": 0,
+   "tier": "muted",
+   "category": "noise",
+   "reasons": [
+    "noise: better buy"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "base_score": 0
+  },
+  {
+   "id": "0d906064d1176e07",
+   "ticker": "TSM",
+   "kind": "news",
+   "title": "Ayar Labs and MediaTek Collaborate to Tape Out Portfolio of Optical Engines on TSMC’s COUPE Platform",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ayar-labs-mediatek-collaborate-tape-210000205.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T21:00:00Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "75c2757efb531c05",
+   "ticker": "MSFT",
+   "kind": "news",
+   "title": "“We Let the World Down”: Microsoft’s Outlook Outage Could Cost Nearly $500 Million",
+   "url": "https://247wallst.com/investing/2026/12/02/we-let-the-world-down-microsofts-outlook-outage-could-cost-nearly-500-million/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T21:02:36Z",
+   "score": 78,
+   "tier": "major",
+   "category": "guidance",
+   "reasons": [
+    "Guidance"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 78
+  },
+  {
+   "id": "85d9774e79d4cf3e",
+   "ticker": "MSFT",
+   "kind": "news",
+   "title": "Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise",
+   "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-expands-microsoft-collaboration-multi-210700588.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T21:07:00Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "b708490570936ea3",
+   "ticker": "NVDA",
+   "kind": "news",
+   "title": "Stock Market Today: Dow Jumps 300 Points As Nvidia Slides; Salesforce Slumps On Weak Outlook (Live Coverage)",
+   "url": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T21:32:31Z",
+   "score": 0,
+   "tier": "muted",
+   "category": "noise",
+   "reasons": [
+    "noise: stock market today"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "base_score": 0
+  },
+  {
+   "id": "53d714cd8ecc06d3",
+   "ticker": "NVDA",
+   "kind": "news",
+   "title": "Update: Nasdaq Snaps 3-Day Rally as Nvidia Retreats; Dow Extends Winning Streak",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-snaps-3-day-rally-213336394.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T21:33:36Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "3ed6ec0f857dc4e9",
+   "ticker": "AMZN",
+   "kind": "news",
+   "title": "Amazon's Secret Weapon: Debt That Costs Almost Nothing",
+   "url": "https://www.fool.com/investing/2026/12/02/amazon-s-secret-weapon-debt-that-costs-almost-nothing/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T21:35:01Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "966aaf2b39733ade",
+   "ticker": "NVDA",
+   "kind": "news",
+   "title": "Jensen Huang gets his swagger back at Nvidia's GTC",
+   "url": "https://finance.yahoo.com/video/jensen-huang-gets-his-swagger-back-at-nvidias-gtc-213647600.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T21:36:47Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "2e4aaa14550f7fb4",
+   "ticker": "SPCX",
+   "kind": "news",
+   "title": "What We Now Know About SpaceX's Space Data Centers, aka the Million-Satellite Starmind",
+   "url": "https://www.fool.com/investing/2026/12/02/what-we-now-know-about-spacex-s-space-data-centers/?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T21:38:09Z",
+   "score": 40,
+   "tier": "notable",
+   "category": "product",
+   "reasons": [
+    "Products & AI"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "musk",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 40
+  },
+  {
+   "id": "9d03edcb3d745da1",
+   "ticker": "MSFT",
+   "kind": "news",
+   "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+   "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T22:00:11Z",
+   "score": 75,
+   "tier": "major",
+   "category": "earnings",
+   "reasons": [
+    "Earnings"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "big_tech",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 75
+  },
+  {
+   "id": "eaab38e4fac6055f",
+   "ticker": "NVDA",
+   "kind": "news",
+   "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+   "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T22:04:09Z",
+   "score": 75,
+   "tier": "major",
+   "category": "earnings",
+   "reasons": [
+    "Earnings"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 75
+  },
+  {
+   "id": "dd4c8dab605c8c10",
+   "ticker": "NVDA",
+   "kind": "news",
+   "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
+   "url": "https://finance.yahoo.com/video/rental-prices-for-nvidia-h100-and-b200-chips-are-spiking-this-year-data-shows-220754419.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T22:07:54Z",
+   "score": 20,
+   "tier": "info",
+   "category": "general",
+   "reasons": [],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 20
+  },
+  {
+   "id": "6ef2631bc7816a63",
+   "ticker": "NVDA",
+   "kind": "news",
+   "title": "Update: Communication Services, Technology Weigh on US Equity Indexes as Nvidia CEO Undergoes Scrutiny",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-weigh-us-221300192.html?.tsrc=rss",
+   "source": "News",
+   "published": "2026-12-02T22:13:00Z",
+   "score": 75,
+   "tier": "major",
+   "category": "leadership",
+   "reasons": [
+    "Leadership"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "ai_chips",
+   "outlets": [
+    "News"
+   ],
+   "base_score": 75
+  },
+  {
+   "id": "793ef147bc7ce496",
+   "ticker": "RGTI",
+   "kind": "move",
+   "title": "Rigetti Computing (RGTI) is up 4.4% today at $10.36. Likely related: Standard Chartered Expands Quantum Computing Research Programme with Oxford Quantum Circuits, Quantinuum, Rigetti, and Qubitra",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLVRDQWtVbXU3UHRaU1ZvTUxGWmZnbXUzN1luRWY5OEIxbTVnQ1FnNUk1ZkVpZmFidDZTTUVRTkZ2U1ZuSWpDcURvWUE3ekRLWTFfbGRESGZIWHlWZGhUOGVhZG1oR0NoUDhNS0trNVdCdjU0Y2NrS2llUGRwalVHRGFoQzFWUVcyZTd3MXZDSU1rSUdUTG0xeFY1aTVFZ0hDblJPNl9vWC0yOUpJSnZqUzFYeXZCd3V4d2NKdEd0elRraHNiYVc3V0tmSjh4dG1CbF92U1BVM1pqMHpLNnVQRUoxTTk5UlNQb2FIZnRraTXSAfYBQVVfeXFMT2dXQXpjTGx0VzhJVmUxVVlpMHdGTlNrbGEtZHdvSGttNkk0dS1ZQW5XcXk5dUxxeUtNeU8wWmJ3V3JHZ2RhcjFLRTBMTWVFR3Q0R1g0YlpSRS1SV1NTTHlQY3l5ekY2cFlSbzdNZS1XNnFnbk5ncTd3RjFzLWFsR1NTbDd2MDMyWldiMWFSU1c1YXZiclBRZk9mOGpvTjlNWER0WmUxRTBacGtpMHBSTldTOGpqUFpfNXo3QmhVc2xtQlc4NHpFSXVQZW5kQWQzc2l3Q1F2TkpNRUw5cUhmanhYdXgtbmVfWjZlZFhBaW1TSWtRNDJ3?oc=5",
+   "source": "Price move",
+   "published": "2026-12-02T22:28:00Z",
+   "change_pct": 4.44,
+   "score": 76,
+   "tier": "major",
+   "category": "move",
+   "reasons": [
+    "move ≥ 4.0%"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "quantum"
+  },
+  {
+   "id": "c2e5ceffc36df610",
+   "ticker": "QBTS",
+   "kind": "move",
+   "title": "D-Wave Quantum (QBTS) is up 6.6% today at $9.38. Likely related: D-Wave beat third-quarter revenue estimates, wh...",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3NQN1dhemM0RFNTWkVtNDVxVm02ellCU2NrMU83Mm93RUlNNHJIcG9iSjJwSy1wN01kcEtxa3ZXZDFNYldLWWZtZWNXSWNvWW9pdlpycElHOWpnc18zempTYUlBUndlZHdZa2k1LVkwNHBrWFl1a0lkNUVKc1E3azVJU0xwOHJBS0hhLWpNc0hzdW8?oc=5",
+   "source": "Price move",
+   "published": "2026-12-02T22:28:00Z",
+   "change_pct": 6.59,
+   "score": 76,
+   "tier": "major",
+   "category": "move",
+   "reasons": [
+    "move ≥ 4.0%"
+   ],
+   "first_seen": "2026-12-02T22:27:58Z",
+   "group": "quantum"
+  },
+  {
    "id": "5c9f4c9ade257483",
    "ticker": "GEV",
    "kind": "news",
@@ -498,7 +1419,12 @@
    "outlets": [
     "NeoTeo"
    ],
-   "base_score": 78
+   "base_score": 78,
+   "category_label": "Guidance",
+   "alerted": "2026-12-02T22:28:00Z",
+   "alert_channels": [
+    "push"
+   ]
   },
   {
    "id": "64a979d56fbf143a",
@@ -538,7 +1464,12 @@
    "outlets": [
     "24/7 Wall St."
    ],
-   "base_score": 78
+   "base_score": 78,
+   "category_label": "Guidance",
+   "alerted": "2026-12-02T22:28:00Z",
+   "alert_channels": [
+    "push"
+   ]
   },
   {
    "id": "8efd796ef51f2a86",
@@ -1225,7 +2156,12 @@
    "outlets": [
     "Seeking Alpha"
    ],
-   "base_score": 78
+   "base_score": 78,
+   "category_label": "Guidance",
+   "alerted": "2026-12-02T22:28:01Z",
+   "alert_channels": [
+    "push"
+   ]
   },
   {
    "id": "d5c9c1203efb00fc",
@@ -1410,7 +2346,12 @@
    "merged_ids": [
     "21be705e92fed6b0"
    ],
-   "base_score": 75
+   "base_score": 75,
+   "category_label": "Leadership",
+   "alerted": "2026-12-02T22:28:01Z",
+   "alert_channels": [
+    "push"
+   ]
   },
   {
    "id": "41e55c06ba78ed32",
@@ -7324,7 +8265,8 @@
     "News"
    ],
    "merged_ids": [
-    "3b381c7872e4fc99"
+    "3b381c7872e4fc99",
+    "01b2e9c6cfc2b463"
    ],
    "base_score": 20
   },
@@ -10251,16 +11193,20 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM2tnVWRhYV9yeUM5LXM5SlhrbnFwRHZQTjRqSDNmY2tyanBMaFVERVc3V2FTTm9ocGVId3VGVUxFOVNHcko0SjdHMmkzeXFqajRHempCQWlsV3ZabmNnWUphX3ZpMlZVUXQ3WnFNODZLbjVyNkdlTjlDR2NHLXZkMVpVNTJKTktRUDNqMkdlckRYVlYyQUVPNFc1UWNscUtvMzkzWQ?oc=5",
    "source": "Electric Vehicles",
    "published": "2026-12-02T14:52:00Z",
-   "score": 20,
+   "score": 23,
    "tier": "info",
    "category": "general",
    "reasons": [],
    "first_seen": "2026-12-02T18:26:00Z",
    "group": "musk",
    "outlets": [
-    "Electric Vehicles"
+    "Electric Vehicles",
+    "News"
    ],
-   "base_score": 20
+   "base_score": 20,
+   "merged_ids": [
+    "850d1da254446026"
+   ]
   },
   {
    "id": "67576df71571707b",
@@ -11167,7 +12113,8 @@
     "marketscreener.com"
    ],
    "merged_ids": [
-    "09acbd682fef2699"
+    "09acbd682fef2699",
+    "a62f99c03cbe8b9a"
    ],
    "base_score": 40
   },
@@ -11190,7 +12137,10 @@
    "outlets": [
     "News"
    ],
-   "base_score": 40
+   "base_score": 40,
+   "merged_ids": [
+    "ba9aff7305bfcbb8"
+   ]
   },
   {
    "id": "5be0ef6fd435a3f8",
@@ -12266,7 +13216,8 @@
    "merged_ids": [
     "7875397bf6bed732",
     "6b1d7df7d84881c5",
-    "6b1d7df7d84881c5"
+    "6b1d7df7d84881c5",
+    "92e7fa518ab00e74"
    ],
    "base_score": 20
   },
@@ -12434,7 +13385,7 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUUhHZnVXWmJuYlFkbW8zdkt0Skg1cERJY09wUEZCRk5FSGc1Y1FjWVZzQ2RwZ3BnU3J1Znc0bklORk53d19CYmJYRXJrQ3dMMjJmOElrRE50TjM5bXpuOVhodGptRzlSTWRhUkxFdEdhXzN2RUNncXV0WEJOOERTMl9TRFN1ZWdoQTVYSGFLLTJHVXJNVDZlVEFaaUVtdkNzeHVtcjRmZmxWcl9nNGFnX0xMYTVmb2k5aUlBVTNHcG4tMEhqNlUtYzBQSFUxRXVEOGd2ZjduMFJnSDJYc2c?oc=5",
    "source": "Fortune",
    "published": "2026-12-02T15:53:00Z",
-   "score": 75,
+   "score": 78,
    "tier": "major",
    "category": "leadership",
    "reasons": [
@@ -12443,9 +13394,13 @@
    "first_seen": "2026-12-02T18:26:00Z",
    "group": "ai_software",
    "outlets": [
-    "Fortune"
+    "Fortune",
+    "News"
    ],
-   "base_score": 75
+   "base_score": 75,
+   "merged_ids": [
+    "d7d7fec8776390c3"
+   ]
   },
   {
    "id": "08bf8485a8bc59f0",
@@ -13963,7 +14918,12 @@
     "5826d038a733cee7",
     "448e9d3d39627d4a"
    ],
-   "base_score": 70
+   "base_score": 70,
+   "category_label": "Capital & dilution",
+   "alerted": "2026-12-02T22:28:00Z",
+   "alert_channels": [
+    "push"
+   ]
   },
   {
    "id": "432352c953121a57",
@@ -14006,7 +14966,8 @@
     "The Lufkin Daily News",
     "WTVB",
     "marketscreener.com",
-    "Bloomberg.com"
+    "Bloomberg.com",
+    "News"
    ],
    "merged_ids": [
     "58c3d71dd13585a2",
@@ -14014,7 +14975,8 @@
     "60957c526492b89b",
     "ce7af3200556f28e",
     "58c3d71dd13585a2",
-    "955a8c54b6c3fe78"
+    "955a8c54b6c3fe78",
+    "28c43edfcd29d53a"
    ],
    "base_score": 40
   },
@@ -15472,7 +16434,12 @@
     "3a6a27c7964c99be",
     "6e5fdd0f63cd7cf1"
    ],
-   "base_score": 75
+   "base_score": 75,
+   "category_label": "Leadership",
+   "alerted": "2026-12-02T22:28:00Z",
+   "alert_channels": [
+    "push"
+   ]
   },
   {
    "id": "a27d87453940f142",
@@ -16418,7 +17385,10 @@
    "outlets": [
     "News"
    ],
-   "base_score": 20
+   "base_score": 20,
+   "merged_ids": [
+    "3660b04d2159ef3f"
+   ]
   },
   {
    "id": "d0e319754cdcd1a0",
@@ -17339,929 +18309,6 @@
    "group": "big_tech",
    "outlets": [
     "upi"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "64ad595a767ffaa9",
-   "ticker": "AMZN",
-   "kind": "news",
-   "title": "Jeff Bezos Sees a Fourth Pillar for Amazon. Should Nvidia Investors Be Worried?",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMnEyUDV6cXFReWJHM3FRX09ad0ZTb0VFNjlBVTdSMURfeHVOamoxU2hIZlFFa1U1em5TckMxQjlaWFJvVlNwRXJDU1p2bnBiLXVabTFUblpGMzVRR0wwX3FNTGttVFlFYnhId2pLQjdHamp1YTNMRkxfSFhoWWtwd0Y4MlhfNkpmbWFXQ1VLSnR5Sllqb1ozSjQwaHh0OWxPNE1kUHJhWl9obUdCUDdtU05fRjNMQWptWXVQYTdR?oc=5",
-   "source": "Barchart.com",
-   "published": "2026-12-02T17:57:25Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "Barchart.com"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "a96100eb97e9783d",
-   "ticker": "MSFT",
-   "kind": "news",
-   "title": "Copilot Business without Microsoft 365: US terms",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb3BlaTI2bTdvRHBTQ2RlcGhMM3FVSEdUeWRqbHRfTzAwbXczYmoySEE0OEctUFpKY2hFSUpXR2kzVzJZR0VNY0Z0V3d3ZVFtenp0aU9yVWJjbnJfSUNHLTEtLVBuOUhYMmd6T0N6Wnh0dTJOSll2VTR1cTFSOG5XellBaTZ1SDRub2RJb3VoU2l2OENHQUt3MGlR?oc=5",
-   "source": "NeoTeo",
-   "published": "2026-12-02T17:57:53Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "NeoTeo"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "ecbc290f14e22b4b",
-   "ticker": "AMZN",
-   "kind": "news",
-   "title": "Amazon tightens AI toy rules after NBC News finds disturbing responses",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVk9VZnhYRVh3RkdXVkdCWE8zQzlfTWphWHZjX0JNNHZfZXItUVktUURaWUluM0pCVDM2YUhnU0F1U19hUFBXSXk0WkNOb1JiXzNuazlwa3FSdGhjakxIeFQ3Nm9RQk40SXotWmQwYk5DWVpldzE0Q3hkcDBwc1BKQy1lRmw3cHd4ZFVIZ1F5NWc2Z2t0RndyUQ?oc=5",
-   "source": "NBC News",
-   "published": "2026-12-02T17:58:21Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "NBC News"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "02fafca0f0794046",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "Howard Lutnick will answer lawmaker questions about Nvidia one week later than originally planned — and without cameras present",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOSG83NWdjZ3pIYzRqYTIwbEVMMDE5ekRtY2Q5bEZlaGZSdmhVYzB2RGhDV1I3VXhrN3BySVVQOTdES2hoTFBmanBNT3cyVkVBTzJfbFpqWHFCVTB3VHRwVTdPMU93VmtrWUlZcVlwTFh6X09jQ0xwaW1LWlVZaHI3bW10a0VGc09rUkFtMHJ6aXJRd0hndE5PblhFcWlwdlZLcEJZeXVGaG8xemdocTRvMGZIMzhmQ0taZUNxM1R6QnJJUmhWeVZ1b3l4NVdiMUV4Q2lhM2F5RWlwTHFlVENXeFNXdzBMY3hfTEJvcC1sS0RPelJ2VURDU3dTb3dvMldrbURvUjI5N2ZYWTVBUmZEWg?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-02T17:59:04Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "Yahoo Finance"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "ff8aa48759176179",
-   "ticker": "SPCX",
-   "kind": "news",
-   "title": "SpaceX could be eyeing Anterix’s spectrum next",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeDlYeExnZlpNUnFGLW5ISEh6LXdkLTVlc25zb28tQVFwUkR1VzdTTXlFZGdxLUE4M2E4UF9McTZHNldncWN2WnlmcTNGUFl4N1N6VWxjYkU1eWRPd2k3eTNEUWlFZUs0a0UwMlN0Tnp5WUNLQWNqVWo3RGtZaHhyWVlxcVdLM0RCZExZalZR?oc=5",
-   "source": "Fierce Network",
-   "published": "2026-12-02T17:59:47Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "musk",
-   "outlets": [
-    "Fierce Network"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "3c098db3e9bbb812",
-   "ticker": "AAPL",
-   "kind": "news",
-   "title": "Facebook Messenger is now available on Apple CarPlay",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KQ1ZzQTNGNFdNRkpacTIzTHYxMWRqX0xiTFIySi15dUduUVczNWx0bnRpYXJYQnBUNHhaWkNPSFpsd3hacVFhd2pYdGt3NVFnNFl1bWRjOFBkR24tTi10NURDTVBCaUlnWnc?oc=5",
-   "source": "Mashable",
-   "published": "2026-12-02T18:00:00Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "Mashable"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "d24e7581a1ec3c60",
-   "ticker": "META",
-   "kind": "news",
-   "title": "Trial meta-analysis links AI medical training to skill gains, uncertain knowledge effects",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVVpzbFlhcHRWeXl0N0tGY01HU295Q1dHOGJHbHJkeUw1WmcxMjE2RDZmamR0Y0JVT29BeHUyZGJDRk52M3VjODVINVBqc0x0ZjFVVW8xQUlfTkpLeWFVSy16Q3ZiLWZpX1lCYXpVR0tCcTgtd1ZhUmNQSXZVNi1ZN3JpM2xfVHNndlpuYWU4Y3BzbzdLR05uQ1pSWndiek11b3VKQlVyOWVlWFYzRUNfc1dDZw?oc=5",
-   "source": "Bioengineer.org",
-   "published": "2026-12-02T18:00:13Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "Bioengineer.org"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "6e14db02127376b8",
-   "ticker": "AAPL",
-   "kind": "news",
-   "title": "Apple Intelligence features for China scheduled for December public release",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTWlMZ1NUM0RSVVlqZllxcTd0b1RQd0NjYTVtZzdYMUcyRnByUzF1RXdmdjNIWTN5blNKVjNfTEFFYjJweHd4OXRGeHIyU1pOc3Q5Sk9rSE1pa2VfblBtOGFkMm9NTndySVoybzNxQmV6VFZCYmFRSGJLbnNzYy1qenNTQTZVdl9udklfa1VPa3BuSi1XRVlBaTBydkdNZERHUmdYZjhpSk9CMGVXb09BWWJ30gGGA0FVX3lxTFBxXzNNS1V3dEpLRWQ3Tng0ZWhiY19Cem5ZcVVrUFVaLWgxcy1CZWEwWldNMDFybU92ZFBKbEtYMS1neHp1c3dseGR1U3RNXzVtVkJyazc4MXZoeUVGWktvdmQ4bnRmX3VDMXVvcmNGdlRBYTc3di1QVDN1M1pMNUFDYWw4b2ZoR1oySkYwSXQ3ci1qWmVBdUhIQXIxb2ZuMElrdlVmOEZZeVJiVnNoc1NUYnhZRkJiM3NQd0xNR0l5YlhOWDhvdEVRWmZtSE43ckxhVnY4SzNuc3RSZVo2azI3S0dmTHFOTEtoTzBZalNZN0ZzSTdNV3BjUDZPOGtVWFhOQ2hnUmVfVHVZYWF1YmJGM1pzazNxRUZ2MzBINXZwT19HcHlMNWFhaVBqLW1PbFprbFE1eXpPZEhNalUwaE5ld0dnTzUwWF9PR2pDUGp5N04ya2ZjeF9aU04ycXQzRnlBOTRzcGlNYTJCdFlzMy12ZXVEZ0s5NkJoYTJRWDJ3dUVlNDhSdw?oc=5",
-   "source": "MacDailyNews",
-   "published": "2026-12-02T18:00:47Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "MacDailyNews"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "71b0de9004a88be9",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "Even Situational Awareness Goes Bearish on Nvidia",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlpPOUZZMGNMeHhybmFsUGFvZE14bkhYRmsxWDdnM19nb0RNRWZvRkxVUVc5WDR3QlpUd29Lcmt4d2tJMkJMWFdHUVFwbGhtYzM0VldtOWN1clBGWGlINEJweEJMWEZEekU1RVhJdzNGU1lpQXJLSl80RUhyc1lhYzA3b0dIN2xjakFUMnlnVFdOM1ZpV0h3aS1VVkN3UjNQX2JvUm13?oc=5",
-   "source": "Bloomberg.com",
-   "published": "2026-12-02T18:01:10Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "Bloomberg.com"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "434c1edbd9f0cd79",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "'Always keep national security in mind'- Huang speaks at Nvidia conference after congressional questioning",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45NTh2bkpwdDdCNDh5cVhWZ3k0SHg1RzFsalk1OUxxMjZMYTBfMUZmdnBrTExZMXd3OHJPbmYwaTg5Vklyd3E4R0xCUm1MS1ZXZDNYVzRodng?oc=5",
-   "source": "BBC",
-   "published": "2026-12-02T18:01:14Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "BBC"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "befdb7c343583043",
-   "ticker": "ORCL",
-   "kind": "news",
-   "title": "AI is a mirror, not an oracle",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVh4R3dyaGd2T1cyU0I3SElIam84aWRQdGxNbTViR1RwM2hWSWFHLXBaVE9HeTM2ZXFESm1BYUZmZGVMRFd4TTE0SEVtbjBxOGlYLURMc0ZreXdMb2FyNXhMZDNwVmpnYkRQaFVmOXBLVnA3QzVTc3V6SXVVQU56M3dHdUpuUnhqd0FZY0FnakxfQXV1SHVkRHNROEZ2MnQ1a2fSAacBQVVfeXFMTzRQN1JHYU5DSW9LeFgtNVN2TE9URXVaX0NnRUw0a1NGRTJsc0oxN2Q2T05EWTlFYlV1NGhEekhXT0wwSnNnSHlMUk1DWXJQVzFJR09HQzJJOTR6X0Q4Ynd4eDZnN1gwU3RCS2diUmZiMkFWZldZdFl0YzNKRVpDX1ZRLXVoUWNPT2VYSEU3S0NBNTl3TE82WXEyLTVjandyRnp3NFhLaWc?oc=5",
-   "source": "upi",
-   "published": "2026-12-02T18:01:15Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_software",
-   "outlets": [
-    "upi"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "0ffa1959fc996068",
-   "ticker": "AMZN",
-   "kind": "news",
-   "title": "New From Amazon Re:Invent: New Ergo Model, Greenlight Reasoning System",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWHNqdWQycHZjUXVRMXpKcVczSHpVZjgwNURJMnoxcWExdy1qZjBmVjBsQ3EwR3M2RmQ4TGowMHctMHlnaEZybWdWMTlYQ2FOdG5jSUJmZEpCM0J0RWZ1eExyVWptWDRsT1VQWjBod0xZejk1dFpFWnYyTDR3TU4yUExXZkpNemNwemdYd0JPd0d6VEgyRGYzeXRraXlyY185X0pnOVh1VTc0RWo3RmR4NWRTamgzRXJYcEFR?oc=5",
-   "source": "Forbes",
-   "published": "2026-12-02T18:01:24Z",
-   "score": 40,
-   "tier": "notable",
-   "category": "product",
-   "reasons": [
-    "Products & AI"
-   ],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "Forbes"
-   ],
-   "base_score": 40
-  },
-  {
-   "id": "217d3906c7a58cda",
-   "ticker": "ANT",
-   "kind": "news",
-   "title": "Princeton and Anthropic study finds AI agent memory can trigger unsafe actions",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGJoRy1sRW5GSElYMjlYdFpRVnppb3pObVlVT0daVXBnMG5yUWlxSWM4SmQ3U2JpU3Znb2Q5SFRER2FyQ2VQbW9CQ2MtRmxKdnFvdXdNX1VELUI5WW9oVFItZHZ4MENNWkhLUk55RnhWNzhfMlVKVE85ZGtyMDhIag?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-02T18:02:02Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_software",
-   "outlets": [
-    "Crypto Briefing"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "ad3c1adeff4b1937",
-   "ticker": "AAPL",
-   "kind": "news",
-   "title": "Warren Buffett's strategy for buying Apple stock shared by Liz Claman",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FZ2p3SkdyZ1lkTUVvVm1IeTI5TExJbjJxMnJLaWZfWXN1Z2x6amVTWV9YV2F6M3NZMzFZT0Uwd2lwSkJTQmJYZGU2UGV4cnVxTF93MDl2TnltY2M?oc=5",
-   "source": "Fox Business",
-   "published": "2026-12-02T18:02:06Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "Fox Business"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "af2ef708ad046574",
-   "ticker": "GOOGL",
-   "kind": "news",
-   "title": "How On’s 15 AI agents sped up its AWS-to-Google Cloud move",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbEF5T3BvaGpZd053QUJmUUk4Mmh4WXFRNmFWblBRZ01hOGFCcXd0QmQtZ0ctUGNPTW9DTXBzZ1hBTmNrd1R0RnF1UVZvRktIMmVGLTVCU0EyZHBkTW1OU3cwbUltNWtiUG9lVENwTzJCRHhydURCR2dtdDFVVnRfdTZzVkxDb1BMdU10ZGdmUDhmemRlazM2NnVMcm5Jdw?oc=5",
-   "source": "TechTarget",
-   "published": "2026-12-02T18:03:31Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "TechTarget"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "3cf3071f01d102ff",
-   "ticker": "MSFT",
-   "kind": "news",
-   "title": "Microsoft outage exposed vulnerability in NC government",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc0FUb3VWTWhHUG41bll0dWpWTVBSRm1YN2RCdEpEcXJqX2VzVjNtbE9pdkxGYTBrNlFUdnRKY0ZYVzhkVU9FajRFUi1SQldhM1M1NmlNSkxjRWQwSXFJS09YV3dyMW5ERDNZbWwwdXZEbi1ybEZuY1RPekRzbENieDJNOW53ek1yWDF3dFkwWnBndWVEUjBIY1RoeGozQQ?oc=5",
-   "source": "Carolina Journal",
-   "published": "2026-12-02T18:03:44Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "Carolina Journal"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "69406017e33bd18b",
-   "ticker": "NOW",
-   "kind": "news",
-   "title": "ServiceNow (NOW) Expands AWS AI Agent Oversight Tie-Up as Shares Trade Near Lows",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVjBVVlRIUlBsREtjaHV2OHRjZ2UyeDN0OWFhZHdWVThQS3pGandMY2tZeTZVTmttOE96SFZFUWtZeG12ZFVPeHB4S1ZEZDRlb1VnRE94NThwd3M0UGU1Q0d3T0Rud2tJSjd1Q2N1ZW1uNGNhN0FrSHI5OXBQYWo4dF9UaE9pTTVCNmg2Q0hlSUplWlpjSDJydTREWkZyX3RlbzgtUEQwcFpCRTRzcW1QOVlXRWgxaDA?oc=5",
-   "source": "GuruFocus",
-   "published": "2026-12-02T18:04:02Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_software",
-   "outlets": [
-    "GuruFocus"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "a85e2b8ff08b8cb1",
-   "ticker": "SPCX",
-   "kind": "news",
-   "title": "UK sanctions five firms behind Russia's Starlink rival, which Budanov says Russia uses over Ukraine only part-time",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQ09CSVZGN3VzSWRIQ00wVlFHc181N2VsRzBCSG8xV3hYUm9CUWVRTjc4NGpoQUhjZzdkeXcyeGU4QWRvYncxb3FYcEx6YlVvVVJZbldvbkRxTmZYeEdfQ01CUVY5di05RWM1NkxyUEwwVmp1LWh5R1RQNzluY3lHckFnYk1EWkozQ0s4Z2xVQnBNRDhaZllqN25sNXJSdDRZb0tSQmYtbkpFWUhpd1JEaWFqaFlXTjFPTkdTczBSSEJ3Y1RUaW5GWXE2U2NWa1V4QkVYVjNVUk1mTy1Wb2U4OGdHbjkwVnc?oc=5",
-   "source": "Euromaidan Press",
-   "published": "2026-12-02T18:04:22Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "musk",
-   "outlets": [
-    "Euromaidan Press"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "002710b91f352974",
-   "ticker": "AMD",
-   "kind": "news",
-   "title": "Taiwan Semiconductor Is Up 24% This Year but It's Lagging Behind Intel and AMD. Could TSM Stock Catch Up and Hit $500 in 2027?",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU1ZIRE9wN0tfTHA1S0hZeHpHeXBhREdnU080Qll0a2RfZFlfVG1LcE45Y0tsdDM3Uy1uTTh2Q0ZrdjZRbS01U3JTSEQ4UEVLMGg2YU9Zbk80bUhWalM3aTJWVHpGV1hZMVc1anFuQVpyR0hkMGZNRTROUGNxQ0JERFZLQTFYS3BTOG4ycnV6emVoQ1JkdXhWYjZTbHZfRGZWcUNvOVAyX2lFc1FGMnNKWGlkT2tOTl9UaHNhREhWbFJ3aUlsVDYybElRdzV2cWFoZmV2WmN3VzRhMlBGSHgwUDZ0eXZDbjEtdHlaRzc1MkZibDFvVmc5eA?oc=5",
-   "source": "24/7 Wall St.",
-   "published": "2026-12-02T18:05:00Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "24/7 Wall St."
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "e3c0656a13791f98",
-   "ticker": "TSM",
-   "kind": "news",
-   "title": "Taiwan Semiconductor Is Up 24% This Year but It's Lagging Behind Intel and AMD. Could TSM Stock Catch Up and Hit $500 in 2027?",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU1ZIRE9wN0tfTHA1S0hZeHpHeXBhREdnU080Qll0a2RfZFlfVG1LcE45Y0tsdDM3Uy1uTTh2Q0ZrdjZRbS01U3JTSEQ4UEVLMGg2YU9Zbk80bUhWalM3aTJWVHpGV1hZMVc1anFuQVpyR0hkMGZNRTROUGNxQ0JERFZLQTFYS3BTOG4ycnV6emVoQ1JkdXhWYjZTbHZfRGZWcUNvOVAyX2lFc1FGMnNKWGlkT2tOTl9UaHNhREhWbFJ3aUlsVDYybElRdzV2cWFoZmV2WmN3VzRhMlBGSHgwUDZ0eXZDbjEtdHlaRzc1MkZibDFvVmc5eA?oc=5",
-   "source": "24/7 Wall St.",
-   "published": "2026-12-02T18:05:00Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "24/7 Wall St."
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "714ea64195f11453",
-   "ticker": "CEG",
-   "kind": "news",
-   "title": "Corning adds Constellation Energy's Data Economy chief Daniel Eggers to board",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaXVPN3JtSGVBamw3TTVLTFZvSG9hMlJpTUtiSFhpQlI5X1cxN0k0Ry16WW9OTHdrdTNnVi1VcHJFREhtcDZsNC1lZzItdkR5RTNsa1ExRmdNRjhuWWdmT0p6SWhJSDViSXV0VkZ4YlhLTkhldVcwRTlKMnN3TzRvb05XRWhVT0YyY3JuSkNJMHpWRVVZWDM0QUdoaWdoQQ?oc=5",
-   "source": "MLQ.ai",
-   "published": "2026-12-02T18:05:04Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_energy",
-   "outlets": [
-    "MLQ.ai"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "162d522814344785",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "Nvidia subpoenaed by DOJ in chip investigation",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM3NyM0twT2NNZVcwNl9KUDE4OU1qM3V2bnptcllFbi1rZUYwZ1NrVlhmY1RIdmRHN2ozUExmX0xDWHRkSFdxbng2TklYdTI2NTlhM3Z1SlVuU3pwc0RaVmZOaWdZcWM5a0M4eUh3bXhyM3MzWVRieGQyQzJMeUc3VWk3N0xzNnc1czllN3VacTZEeVpXeWlfMDVWR3pVWlVxMVozVGwtV0pzdw?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-02T18:05:10Z",
-   "score": 73,
-   "tier": "major",
-   "category": "regulatory",
-   "reasons": [
-    "Legal & regulatory",
-    "Products & AI"
-   ],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "Yahoo Finance",
-    "News"
-   ],
-   "merged_ids": [
-    "162d522814344785"
-   ],
-   "base_score": 70
-  },
-  {
-   "id": "a09b9c7412d826ae",
-   "ticker": "GOOGL",
-   "kind": "news",
-   "title": "Google’s TPU Pod Costs 64% Less Than Nvidia’s Rack. Per Gigawatt, Bernstein Finds Almost No Gap. Good News for Nvidia",
-   "url": "https://www.tikr.com/blog/googles-tpu-pod-costs-64-less-than-nvidias-rack-per-gigawatt-bernstein-finds-almost-no-gap-good-news-for-nvidia?ref=yahoofinance&tlnk=yf-261202-c4fgccqf&.tsrc=rss",
-   "source": "News",
-   "published": "2026-12-02T18:06:09Z",
-   "score": 40,
-   "tier": "notable",
-   "category": "product",
-   "reasons": [
-    "Products & AI"
-   ],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "News"
-   ],
-   "base_score": 40
-  },
-  {
-   "id": "1e8972e8f873d32f",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "Google’s TPU Pod Costs 64% Less Than Nvidia’s Rack. Per Gigawatt, Bernstein Finds Almost No Gap. Good News for Nvidia",
-   "url": "https://www.tikr.com/blog/googles-tpu-pod-costs-64-less-than-nvidias-rack-per-gigawatt-bernstein-finds-almost-no-gap-good-news-for-nvidia?ref=yahoofinance&tlnk=yf-261202-c4fgccqf&.tsrc=rss",
-   "source": "News",
-   "published": "2026-12-02T18:06:09Z",
-   "score": 40,
-   "tier": "notable",
-   "category": "product",
-   "reasons": [
-    "Products & AI"
-   ],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "News"
-   ],
-   "base_score": 40
-  },
-  {
-   "id": "1d8f7a4094419d2c",
-   "ticker": "ANT",
-   "kind": "news",
-   "title": "Anthropic Is Risky, Says Baird, but Analysts Are Still Buying the ANT Stock Story",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNelk5b280eWg1ajNGTXg4Vjg5QmRZREJWSUVPZDYtSVB6YmFSSkVsSE12WWc1QXA5bkI3bl9BY1NVc3Fiekh0czRZZTBTaW0xRi1XUFpQWjhCVl9nSWhIWDR2TVEwOWlDNGhFanlSdTBFdE5CZE4zRTRrcklpajFiUlMtelpVakYtQnhHeXpTbXJsZDlvTi12dEFpaC1yMy1VUXl0dmp1QVZuY2NRR3gzRWRwbnE4TWF5ZjRkbm9NdHM?oc=5",
-   "source": "Barchart.com",
-   "published": "2026-12-02T18:06:12Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_software",
-   "outlets": [
-    "Barchart.com"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "9f0d2594b8156ba9",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "Nvidia Selects MDC to Pilot New AI Courses",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lclJTNF84U0h5OFU2UG1rTnQ1Wk1jN3FKSldEcnhwLTRQTWpFVU9xeS14TzVDV2xQUVZ0bENFY2xsM2l5ZFd5bjZlNkVvM2VhS3RXTTZ0NW1INW9CUzJQU3dfU25vTDRVeDctbU5jcEN4QQ?oc=5",
-   "source": "MDC News",
-   "published": "2026-12-02T18:06:24Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "MDC News"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "ecc9b78cdadf4fc7",
-   "ticker": "ORCL",
-   "kind": "news",
-   "title": "Thank You, Warren Buffett: What the Oracle of Omaha Taught Investors About Money and Life",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVZFRGhGYVg2SHYxQS1sYkg0OExPeXMtdWdOV1dwYUZqbk42NElEb2xzWHZKVDVib1VvS0diRUJPajU4Y2JCYWtXZjctVGZsMHFwWV9DaXVPbnhWTTdZZVJfdld1Rk5NREg3cTlaNGdqR1VIWHluNkk3eFhDa0puc0NPSDc0YjI4UDBLSDJIWWFNZmp2SGZwUktNZkloWFBHeEx3Tmp2RGoxdlN3dFRlWjU3c05Lbkg3U01DX0FtYmtlY21KREUxNDQ4QXY?oc=5",
-   "source": "Bloomberg.com",
-   "published": "2026-12-02T18:06:27Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_software",
-   "outlets": [
-    "Bloomberg.com"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "fae1c32dbeb7c999",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "Is Nvidia the AI stock still worth 'betting the farm' on?",
-   "url": "https://finance.yahoo.com/video/is-nvidia-the-ai-stock-still-worth-betting-the-farm-on-180653691.html?.tsrc=rss",
-   "source": "News",
-   "published": "2026-12-02T18:06:53Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "News"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "44cb8498b8032507",
-   "ticker": "GOOGL",
-   "kind": "news",
-   "title": "Google Cloud is cleared for NATO Restricted data, after AWS and Microsoft",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLTZ4UDB2a2Q2ejFidmFvc0ZGc1lqNHhXV1NjYjAyN2h5NmNuMWdSRXRIdUJJQ1BIU0xVeWpYUlFBT3JCdmlLY2NxdGlPTnYxLVIyUnhkNVRlQlJOYWplUUFaOWhhOXlDWjBidkdMajdMb2l2c1BNT3JqWVJZcjJMSQ?oc=5",
-   "source": "The Next Web",
-   "published": "2026-12-02T18:06:58Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "The Next Web"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "a6ddb05c35a5bfc2",
-   "ticker": "MSFT",
-   "kind": "news",
-   "title": "Google Cloud is cleared for NATO Restricted data, after AWS and Microsoft",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLTZ4UDB2a2Q2ejFidmFvc0ZGc1lqNHhXV1NjYjAyN2h5NmNuMWdSRXRIdUJJQ1BIU0xVeWpYUlFBT3JCdmlLY2NxdGlPTnYxLVIyUnhkNVRlQlJOYWplUUFaOWhhOXlDWjBidkdMajdMb2l2c1BNT3JqWVJZcjJMSQ?oc=5",
-   "source": "The Next Web",
-   "published": "2026-12-02T18:06:58Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "The Next Web"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "2b9d62589dd69e3b",
-   "ticker": "AMZN",
-   "kind": "news",
-   "title": "Twitch CEO Dan Clancy Exiting Amazon-Owned Livestreamer",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeExwR1NtNW85bU9VSTVUdkhESlo2RG1fcWo5eXBWS2pLWVpnM3BkSV81ZnhQX2h5V0FiMUVvZHRUdzJfSGhyTUNnYzl2cXZJWlV1TXczRXJ4RndxWlkwOWdMWldlM042NjZxemo3R3ViWERqRWJPLUJsUktEM3EzS1FuZGRwanQ0WWVoSDlZMnUtV1pT?oc=5",
-   "source": "Deadline",
-   "published": "2026-12-02T18:07:00Z",
-   "score": 75,
-   "tier": "major",
-   "category": "leadership",
-   "reasons": [
-    "Leadership"
-   ],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "Deadline"
-   ],
-   "base_score": 75
-  },
-  {
-   "id": "791cf0e557ac858d",
-   "ticker": "ORCL",
-   "kind": "news",
-   "title": "Will Rising Debt Change Oracle (ORCL) Narrative",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRWNlcHBrbjVtYVVKNXF5czc3RGVFb2NQOVVwQlMxUDZkMUEyLVZLU29kR1MtRTJuNm9Val9rYTM2R1A1NmVRbGI4MXNMY01QQ3g5dnFOTS1GWGs1OU1ad3RFOE84X0RTWVc3ZVpFMW1PZVhHaHJVZ1N4Y3RObTN3dUdsbmRyaHBYRnZ4YU94YTgyeXhqWGRnR2YxWHRlSjU4ZnlrY181WGFXSTZ60gGyAUFVX3lxTFA3OGhrSV9ULWR6WkM2RUk0Y0xUT2p5ZDFZb1plWVlxTFJRLXBOUU44c1N6UWVrQWNLR1lmWHhTTXBncWMxYW5nRWgwd1ZXYUMtLWgxbFIyeG9UbnIydzZhaHVIaEtjbVZJNDhQWjRzZ3FfUTM2RF92b0dOdVR1RWFLbEVwWWlPVDBYXzhoMXloRlRkLTFCelFTanlKMHZPeHQtTW11ZTBFR0R6alNkSzhpa3c?oc=5",
-   "source": "Simply Wall St",
-   "published": "2026-12-02T18:08:57Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_software",
-   "outlets": [
-    "Simply Wall St"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "28c0dcbf2ad35d12",
-   "ticker": "GOOGL",
-   "kind": "news",
-   "title": "Parents file lawsuit to remove Google Gemini AI from school products",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWmZ2bkRfY3FRQmw5XzBQTV9aaDl2NFo4QnRScjQ0Z29JZWhNb214bm1zYk9OaHVuM2JUVDNYMjZ0MEFGU0tyYk43dWhHM1gzbTRnUXF5eE40VFBTbFc4ZzFMb1A0N19uRG5sNk9kS2V4cGN1ZlpIYmlNNndIenV0SkNIeW5kQkl2U0MzZTh4V0U4MnhfR0JV?oc=5",
-   "source": "The San Joaquin Valley Sun",
-   "published": "2026-12-02T18:11:56Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "The San Joaquin Valley Sun"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "7698fe0ca2e219a2",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "Rubio vows ‘accountability’ if China received Nvidia chips",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeEZqMkg3MzBoa0QxTzdyV3p1VmZhMm82c2JNVVEwRWduMmpSZ2lVeER5NFRrTHQ2amtJWGZtU2ViVlM3YWp1RUlGRk96Tm1mbnVGeEUzSkNfc0ZHYVd5bTJ2MU9BcTBjVnUxdl9obXlrSDl4Uk9YQ2Y0bWxQQ3h5cHVmblpXbjJmNHNQUWVWT3pncnZEY3ZQQWk1a1BBamwwd0taWU10YWRYaG9CZ2QxUFJZb3BCdw?oc=5",
-   "source": "NBC News",
-   "published": "2026-12-02T18:12:09Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "NBC News"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "75dfc2e15d57f346",
-   "ticker": "SPCX",
-   "kind": "news",
-   "title": "Emirates Now Has Free Starlink Wi-Fi on Eighty-Four Jets, Bringing Live TV to Seatback Screens",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQmxQWlRac2UxT2hfYmVKLXRwMVlHelQ4cDk4MFFzNW05aHc3dDZTbmFWRXhBMTY5UXJieGN4ZUZqcy1wZmlXM0lISWRMYktmOGp1Nk4zNTBaS2xVMUVhd2NOQUJ2Z3A3bFg5MkxjVWNHZEZKNkVwajZyc3Z2XzNSTjQ1bXhiTEZqQzBOa213UUZ5NGtlbE5CUWQ5S3NGOVVQQVBDOU05dkxQMGJHNEhYcjRxMEVndldiU0E2NWs3ZElXZ3ppMC1QYzJxZGJULWlwem5YMUhZSktIRnBLMG5J?oc=5",
-   "source": "Travelers Today",
-   "published": "2026-12-02T18:12:35Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "musk",
-   "outlets": [
-    "Travelers Today"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "f84f5ea6b2949363",
-   "ticker": "META",
-   "kind": "news",
-   "title": "Meta: Soon You'll Be Able to Have Voice Conve",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWTVsNHVFdGFrdWZLcXdOa1pndnpnTWVBZEpJdW5RVWlpZHdROF9HQnBFS0xLZmtoR3M3LVN5eE1vdVlyM3BDXzZtVnlrdTg4dkNwczJGRF9XOTMxemhrUW9tT0FQdzJZWWlGcDZjb0dEbW5yX0gwLWlDMXNnRV9fNWZPTE1xRzFmWm5NRVBfSWg0c0VCelpvaVA5LVU?oc=5",
-   "source": "Moomoo",
-   "published": "2026-12-02T18:12:39Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "Moomoo"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "9c11aa697161d22e",
-   "ticker": "AVGO",
-   "kind": "news",
-   "title": "Bank of America resets Broadcom price target ahead of earnings",
-   "url": "https://www.thestreet.com/investing/stocks/bank-of-america-cuts-broadcom-price-target-ahead-of-earnings?.tsrc=rss",
-   "source": "News",
-   "published": "2026-12-02T18:12:42Z",
-   "score": 75,
-   "tier": "major",
-   "category": "earnings",
-   "reasons": [
-    "Earnings",
-    "Analyst ratings"
-   ],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "News"
-   ],
-   "base_score": 75
-  },
-  {
-   "id": "db7df9c42dedd0ea",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "Justice Department intensifies criminal probe of companies connected to alleged Nvidia chip smuggling",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlhyTW44czhNMUx0VnZUcEt5S1E1ZEQ1bDcxQ0dBVlN6VlpvdlE4THB6MU9wa2RDMUxwTHYzTmZneWZacVdueTdxdlQ5WVNYZUIzZFM5S2lsZXlpR3BDLVRMV1VHemlpa0oxdU8ycERGNFZyR1MyNFhWUDg3QUpoZEdGLTlTQjVM?oc=5",
-   "source": "CNN",
-   "published": "2026-12-02T18:13:21Z",
-   "score": 70,
-   "tier": "major",
-   "category": "regulatory",
-   "reasons": [
-    "Legal & regulatory",
-    "Products & AI"
-   ],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "CNN"
-   ],
-   "base_score": 70
-  },
-  {
-   "id": "0c83680abbf2834f",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "Jensen Huang Loses $4.2 Billion As Nvidia Stock Falls Following Hearing",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTBpMm1HSlMtcHlGdy1ndFV2NUl4RkRGRzNXQWJ6OWZrTXZVSVdXNlgxcFpXVnZ5RGstTXNValNhUXRPSllOcUxvYkNucnk5aGpiNExDc0JzQjBnejBIcjYtdGtDSnRiTEp2RTg5dzJWck82Z1JUUDNSajV5UHg2bGY5cG8ySzRkQUZka2k0ODBURTZ5YlQ3Q3VRLUVqS0J6TnN6dWxuN3Rfa2pqN3VYaXktZXM4eDZfQmxWX2JtZFM5TFE0VjVZdw?oc=5",
-   "source": "Forbes",
-   "published": "2026-12-02T18:15:13Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "Forbes"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "3f232ac8e9fcb03f",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "The risks of US dependence on Nvidia—and how to manage them",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdFl3VWZHczJFd2F2UTVJZm9XaFVfeWp5THRVZG12dzlBTmVsZnBQcUpmdHVmTVluTzhnSmVieWVFbk5DS3hHUG1oN1ZGUGZkT3ZsXzY4VmU4c0tlZ1ZBbjRnRGtZaU9rUk5aM09wQmtpRHYycFZPYkpzQWFEQ3hrWjZQdGtJTWxlM3ozeUxGMUhPMzdEMnVFRWRKN2d2TEc0MkhVRHIxZTJMWU9rREE4eXRn?oc=5",
-   "source": "Atlantic Council",
-   "published": "2026-12-02T18:17:00Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "Atlantic Council"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "cbb171b348fed6dd",
-   "ticker": "TSLA",
-   "kind": "news",
-   "title": "California Judge Likely to Rule Against Tesla in Racism Case",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVhzUDJ2bWNlYzBCU25sVEc3M0xlY3FFV091Z0c0dzZ5SGx0M1plbzhQVDNkNUg2Y21zRURLSnVSRDBFTzlqRV93QkFNUFdXVUpoTVlBNkFCWEJsTzVORkthVVF2aVNQTnlHcUYxQUhVejNNQ3hTeHlxWkNGREc3UFhCUlhVYjA?oc=5",
-   "source": "The New York Times",
-   "published": "2026-12-02T18:17:48Z",
-   "score": 70,
-   "tier": "major",
-   "category": "regulatory",
-   "reasons": [
-    "Legal & regulatory"
-   ],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "musk",
-   "outlets": [
-    "The New York Times"
-   ],
-   "base_score": 70
-  },
-  {
-   "id": "a57bb34b674edfcb",
-   "ticker": "META",
-   "kind": "news",
-   "title": "Meta's Forthcoming Social App Wants You to Touch Grass",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWXJMN1hEb3lZN1dMNWp0cWpPenVZd0Jja2xBZENueFgydVpRc2xhWkE5NFlLMU1zc2g1REhHMjB6QkxfbkNLcmx4bWs3dUlCVTNLNmhETnpnMmxLTVVneW9lZmJ4OWMzVk03V0x1ZzRFUkRiN0c1TGY2cS1POHU5R09UZkUxSXNWM3BLMFhaaEw?oc=5",
-   "source": "ExtremeTech",
-   "published": "2026-12-02T18:18:21Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "ExtremeTech"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "82e73939ee5a624e",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "Nvidia Stock Price Prediction: Could NVDA Reach $300 By 2028?",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVC1OOVRXNlRqNF8zbk1ON1R5V2FLc1BNVkE0QmplNmlRYjZIcnhMek1lQjBtTFNvSDVXc192c3hEYnI5d2F6bC1fdVZtendkTmNmZEhrb3FBUE9oMWxZX1poVUFvRE5Ka2JzdlJzNENNTWp0WHl2dkMtUDhMYzN2cFcwX3BQdE1qbHMwcl91TDRqZ2lxUVZFODdGeUFDd2d1aVNXYTNJX19KMzV3RFJSX2NLdlZoMjlOd1htMm16Y2h6NUxZ?oc=5",
-   "source": "Benzinga",
-   "published": "2026-12-02T18:18:53Z",
-   "score": 0,
-   "tier": "muted",
-   "category": "noise",
-   "reasons": [
-    "noise: prediction:"
-   ],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "base_score": 0
-  },
-  {
-   "id": "fccd7d2ebb9dcb36",
-   "ticker": "SPCX",
-   "kind": "news",
-   "title": "SpaceX CHORUS Launch: Falcon 9 Liftoff Guide and Viewing",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1hHNVBoOFRCTF9JNl9PV2ZzV3c4TGtHNUhIZkIxRldLVzhldUM2LVpuRS1NMkJVZHFpMnVjR0VvVC02d1ZPNEhtSV93ZWk4eWI0YnZ5WXRhY1ljS21Fc19iYm9rclp0Z2dXdVNZRDVlcno4dlhubWd6TzZJXzVLR1RHRVlZcG56Ykl0TEhxaFBrS2o3Q3RUa1Fn?oc=5",
-   "source": "TalkOfTitusville.com",
-   "published": "2026-12-02T18:18:57Z",
-   "score": 40,
-   "tier": "notable",
-   "category": "product",
-   "reasons": [
-    "Products & AI"
-   ],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "musk",
-   "outlets": [
-    "TalkOfTitusville.com"
-   ],
-   "base_score": 40
-  },
-  {
-   "id": "b37682624475b6c9",
-   "ticker": "NVDA",
-   "kind": "news",
-   "title": "Nvidia's Jensen Huang faces a widening probe as livid lawmakers demand answers",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcFZnYUJGSGpMT3h2ckV5c2htVWZSMm9kZWgtaTcwQnhuX20tQWpiUFplenJLSVpZSkhKWl9UUU0yR0pzVnZMWEFaOHV3UjZNQktsN3dCblpKMVNnRk5qSFlBeTZyV3h2eDI4b3FPejdLM1pBQjNpMFdkSDRGM1FCckkxRy1hd2g5YlRuX2Exek9FRE5JdUpmTUpHaDAwdVVoSnBVbVExNmk5QlNUZ3hzZ3JvR0ViNjVOSzdCaw?oc=5",
-   "source": "Audacy",
-   "published": "2026-12-02T18:19:00Z",
-   "score": 73,
-   "tier": "major",
-   "category": "regulatory",
-   "reasons": [
-    "Legal & regulatory"
-   ],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "ai_chips",
-   "outlets": [
-    "Audacy",
-    "WSLS"
-   ],
-   "merged_ids": [
-    "b37682624475b6c9"
-   ],
-   "base_score": 70
-  },
-  {
-   "id": "feb4e3aa7732963d",
-   "ticker": "AAPL",
-   "kind": "news",
-   "title": "UK Supreme Court Sets Aside Award in Optis v. Apple : High Court Must Reassess Royalty",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNam9YemtOWFozZlBxdldUaEFPaHpFeWVqZk5DQ19aWU5oVnpsd2RJWk5ielU5eGMyS09lUEdCekNjRWpUNEp4WDhJVmd4Y2gwNTVwdUtuaGNxZWxhMEtsVll6c1gyd1l5VVg5bklOa1RvUG5pS19QN3ZyNHhLalFrMXIwYWYtWVd4czh1MGpiX0h6cExtTU9nSmtfVWQxUjJXMXZPRXhNbUxvV3NvT0p6bjFxdVl2WFBFc1E?oc=5",
-   "source": "IPWatchdog",
-   "published": "2026-12-02T18:19:40Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "IPWatchdog"
-   ],
-   "base_score": 20
-  },
-  {
-   "id": "2149ddea498379f7",
-   "ticker": "AAPL",
-   "kind": "news",
-   "title": "Apple Makes 4th In-House Accessibility Film After 2 Emmy Wins",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOGdOcEh4UTRWMS0yamhnRVlhc3pjSWNuVjFFODNqT292XzdNZ04yZzh3OXdTOHNrcXhKVGE2X094NXFWR09VZWFwTGNWejRIY3ZXNnY4cDkwR2R4M2lxcFo4V3N5SXlGYkRQNmJDOHk1N0t6Yk0xT19FeVZEM29LUExaRHp0TjRi?oc=5",
-   "source": "DesignRush",
-   "published": "2026-12-02T18:20:00Z",
-   "score": 20,
-   "tier": "info",
-   "category": "general",
-   "reasons": [],
-   "first_seen": "2026-12-02T18:26:00Z",
-   "group": "big_tech",
-   "outlets": [
-    "DesignRush"
    ],
    "base_score": 20
   }
