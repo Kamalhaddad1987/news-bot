@@ -1,6 +1,163 @@
 {
  "briefings": [
   {
+   "id": "2026-12-02-midday",
+   "kind": "midday",
+   "title": "Midday brief",
+   "created": "2026-12-02T18:26:05Z",
+   "since": "2026-12-02T13:30:00Z",
+   "summary": null,
+   "groups": {
+    "AI chips": [
+     {
+      "id": "c0cbe8ec530ae224",
+      "ticker": "AMD",
+      "title": "HPE and AMD expand AI infrastructure partnership with new servers",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLUlxVk9TWldzT1d5ZjFkQWJUN3RtV3h3bFYtU2J3OFhMWk1oWmVpZWRUUXBxUHpNZjdreWstVFB6VDVadEJkekk2NXEwUlBlcFFCUEctVXhncWc3OEY0Y29vel9Zb01xR1hQMzdPVW9kRlBLYzlUTWpDWnYtX0Iyd1h2Uzdfb3Fianl6amdReXBDWFpvdGdjbk5TUVczZUZ0VDFXWDNaNmpqMDl6eHlfaEN6VjFUeWFDYnRNVm5LTmZHZw?oc=5",
+      "source": "StreetInsider",
+      "score": 84,
+      "tier": "major",
+      "category": "deals"
+     },
+     {
+      "id": "2b36c3e490338628",
+      "ticker": "AVGO",
+      "title": "Broadcom options signal 7% move ahead of Dec. 9 earnings By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOVdRT0laSHEtaFhoOGd3S3hLaDExamJITWNBWWZVVkFYTUpXd002cTZvMkZGbXhnSVhpejViS2dyZm5kVkRsZWFCRHhHY2dmWGhNR0tuY2R4LXZ2N1FQcU80V1dWYVVRT1hqVHlBaGNhblBDb3J6ZE1nRmVpM0k0cUNtb21ocnBISWw5WXAzOWZLQXlYX0xMNUpkNzItbEk3SWktdHFaOThuRWlTMC1uODFqVFAzUQ?oc=5",
+      "source": "Investing.com India",
+      "score": 81,
+      "tier": "major",
+      "category": "earnings"
+     },
+     {
+      "id": "47f0c95915df1b2f",
+      "ticker": "TSM",
+      "title": "DIGITIMES forecasts TSMC’s share of global foundry revenue at 71.3% in 2027",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU01FNkMzTXlYVGtQcXFWVkZnc2FsVFpZemxydFZHc1ZFM3czRWFGV3BQbjZPdDNSem1TYXBQTlFJTE1yM1JxMEkzUGRJOVREdWJOcDZXRzJJSkdEYXYyY2ZLM3NaU1VJdWxtSGRWbXp6LTVUM1l4WmJCemJ5WnRsRVl1ckNKS2xCVnRHYVB1T3p4dHRFWlV5YUlMMUFuVjA?oc=5",
+      "source": "NeoTeo",
+      "score": 78,
+      "tier": "major",
+      "category": "guidance"
+     }
+    ],
+    "AI software & cloud": [
+     {
+      "id": "ca49c8ff07b7ce63",
+      "ticker": "NOW",
+      "title": "ServiceNow expands AWS partnership for AI agent governance",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeHpCa1RnWURIb2JxWDRYbFBybGJJLWpsWU4tZktTRU1QWVpxMl9jcGVUY2FFT0ZGUnI1TndZT1VnOUVoVWFBN2R3NGhrbTFTbHVnX2pBRDFva1QtNUFBZnllMWR1UkZxbkFFYXhDNWpFbURyRVVLLWE5VXpibW5VeEZpaUJkOGlhT19Z?oc=5",
+      "source": "Yahoo Finance",
+      "score": 84,
+      "tier": "major",
+      "category": "deals"
+     }
+    ],
+    "Big Tech": [
+     {
+      "id": "5c352bd235aa9c5b",
+      "ticker": "AAPL",
+      "title": "Apple Overturns $502 Million Ruling in UK Optis Patent Dispute",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdTRLa0NYX29VcWhJaU5hdk1BY0dwa1VsVTYtQWJ4TFFqOGFsbDFhV2VpVmdsMmwxR1p3QnY2Q1dnMzNMUy1ibm05cWNJbzJfdjY4Vl9OdC1HYk1sNjNLQ0JIM2FTemUzS2ZxYXMwWkNKLXd5NGJIMEluR3JrLW9GX3BHUFVKWDlxQVpRejg3cTE4QnZxVk83S1o4VQ?oc=5",
+      "source": "The Mac Observer",
+      "score": 82,
+      "tier": "major",
+      "category": "regulatory"
+     },
+     {
+      "id": "75b96fc04b31c99a",
+      "ticker": "GOOGL",
+      "title": "Ex-Google AI Scientist Jeff Dean Raises $1.2 Billion for Startup",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmFoMzZnOE0zSXQxQzVEUk1qcEc5NXhOTWFleV9QNEFkdlpJZVBaMDJhbEdQWF9qSnE5V2FJSTFUa0dkZnFQUEV5dDNVRUtXXzJ2QjBRMkhrNEdqeVk2VC1JUWRVbVRXNFoxTFFoaGhEcTQtZVlzMkZKeEVNU2liQmlQQl81TW5saU83ZUdxc1FjdDZNLThIb0I1bjM3SXJ3aUlMY2VKV1BoYm1wa0E?oc=5",
+      "source": "Bloomberg.com",
+      "score": 79,
+      "tier": "major",
+      "category": "capital"
+     }
+    ],
+    "Tesla & SpaceX": [
+     {
+      "id": "1256d22aeb11e124",
+      "ticker": "SPCX",
+      "title": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR0w1cHJEb2Y1eW9CVTRodkNnYVpMSGdsVUVZaC1NbVhyOEZKZWRqSXdaczBDcENsclh4QUsySE82V0FtRl9xMnBXbGw1ZnJEQWQxSGtZYzdXN2lsWVN5cjlWdHVSZXFFVWJuLTdGcUU1TXg5VmhLS3FSeEpBOFc2bFRLd3JYYTJvQUc2bFNCZEc1MktnMFpzZmcxbTZNY2Q1VlRPRUpwdWVUekk4SFV5X2lQaEVtMkhpQXJUelF0TkduTWZpeFFTQU8wbkdSUUpxRUJxS0FLdw?oc=5",
+      "source": "The Motley Fool",
+      "score": 81,
+      "tier": "major",
+      "category": "deals"
+     },
+     {
+      "id": "57da155b20afa5d2",
+      "ticker": "TSLA",
+      "title": "Can Tesla's Services Business Become a Key Earnings Driver?",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaEp2Q241X2FwVnVBbjBDQjhXOUNMWXd0X3FEcGhUaFVmUUJJeDQxcHE3WWgxYVRZTWJwZGV0VmhKMnN2UUo5UjZ6ek1BSUhRUG5VV3V5bGtiLV8xcWpzLS1RLXh6TGVDU1luWDU4MkhpZXZfSEphaFVBXzZKWUtRUWE0UVdMSnJvbHQ2S0FEMkI4Zmg3QkxjVDZEYldYQ0dMRVFaTHNtM3FuZXJnREotVlkzQl8?oc=5",
+      "source": "TradingView",
+      "score": 81,
+      "tier": "major",
+      "category": "earnings"
+     }
+    ],
+    "AI energy": [
+     {
+      "id": "247cd8656d2f5177",
+      "ticker": "CEG",
+      "title": "Corning Appoints Constellation Energy Executive to Board",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEtBMnhJb29sOXhWbzNacV9YdDlxVUVIVS1Ha1BFbFRpX05UQXFCaC1PT1Jmd2dLaEY0MTZLTFJoNXRWWERTTDJzQlN2cGJCbnRmOXpSWTVVSTcxdzVScU5iV1plTzJpamhmdWZjcldtOWxMT0NycFdEbXIycTV2SXZpR1BCVGRjRjZzQ0NDbFJEeVpuQXJ3RVFubEFPakxqNVZDOUJmQU9lQXIw?oc=5",
+      "source": "TipRanks",
+      "score": 81,
+      "tier": "major",
+      "category": "leadership"
+     },
+     {
+      "id": "d7e89fca2bb083ff",
+      "ticker": "GEV",
+      "title": "GEV Stock Price Prediction 2026-2027 | GE Vernova Forecast",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0J5azR0TnVoUDFvZVRfdGU1dWlIeUptc0Y3emN5WmxwRV9sd3Q0WXZFS25XQlRpQmE4TVVfSkowMXlJcEM2MWZoLVpZRVdXTGt2aUMzWTlUYTBWUFAtNURwQnEzRWhGdWxNMmw4bXBIeHUwd2thVzhIWTNLTFF0R3VtTEtuSTRHR3dxNEw5Y0I?oc=5",
+      "source": "24/7 Wall St.",
+      "score": 78,
+      "tier": "major",
+      "category": "guidance"
+     }
+    ]
+   },
+   "movers": [
+    {
+     "ticker": "CEG",
+     "change_pct": 2.91,
+     "price": 260.8
+    },
+    {
+     "ticker": "VST",
+     "change_pct": 2.85,
+     "price": 134.74
+    },
+    {
+     "ticker": "QBTS",
+     "change_pct": 2.61,
+     "price": 9.03
+    },
+    {
+     "ticker": "NVDA",
+     "change_pct": -2.47,
+     "price": 152.56
+    },
+    {
+     "ticker": "GOOGL",
+     "change_pct": -2.26,
+     "price": 293.21
+    },
+    {
+     "ticker": "ORCL",
+     "change_pct": -2.03,
+     "price": 107.01
+    }
+   ],
+   "filings": [],
+   "counts": {
+    "stories": 882,
+    "major": 131
+   }
+  },
+  {
    "id": "2026-12-01-close",
    "kind": "close",
    "title": "Closing brief",
@@ -4720,173 +4877,6 @@
    "counts": {
     "stories": 812,
     "major": 173
-   }
-  },
-  {
-   "id": "2026-11-17-morning",
-   "kind": "morning",
-   "title": "Morning brief",
-   "created": "2026-11-17T13:44:51Z",
-   "since": "2026-11-16T21:30:00Z",
-   "summary": null,
-   "groups": {
-    "AI software & cloud": [
-     {
-      "id": "f23aed7101d3b857",
-      "ticker": "PLTR",
-      "title": "Palantir Raised Guidance 3 Times This Year. 1 Number Explains Why the Stock Fell.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdUhNeWhNN2paQ0pCOWRqb09HNWpWNEU0eFlFd1RoLVk0MkVlbHpUNzFCcW53THRYT0dORnFWeVI4SDJubXVIYlNJRVJRcWxGVHNjVFlFalJJZmFVbXVQakYtZ2JxMkZwamNnSVZLV0NOT3JBRVIySW1vZ05mN2tLRDJ3UU9Ec0hUSy1xMVhyVU9MN0FQMTVNaldmWGpwUXdoZldlbVh0OEFDY0V1UXNDYmJvY3hIdGtWcGpEZVNB?oc=5",
-      "source": "The Motley Fool",
-      "score": 84,
-      "tier": "major",
-      "category": "guidance"
-     },
-     {
-      "id": "ba5cf17c727fa879",
-      "ticker": "PLTR",
-      "title": "Palantir Is Down 10% in 2026 Despite 3 Guidance Raises: Time to Sell, or Load Up?",
-      "url": "https://www.tikr.com/blog/palantir-is-down-10-in-2026-despite-3-guidance-raises-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261117-vm456628&.tsrc=rss",
-      "source": "News",
-      "score": 81,
-      "tier": "major",
-      "category": "guidance"
-     },
-     {
-      "id": "cb6b8cd875df8055",
-      "ticker": "ANT",
-      "title": "Nvidia earnings, Anthropic IPO put AI trade to the test",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14VklWemM5WkFMc0NybmdVekdtVTRIblpKNkNTLUFtTU9rNi1nQ21wWlctV1hiSW9DdDhLRU5mY1RGOExTeG9WYklFckUxdzA2V25vUUhRazdVajQ?oc=5",
-      "source": "Fox Business",
-      "score": 81,
-      "tier": "major",
-      "category": "earnings"
-     }
-    ],
-    "AI chips": [
-     {
-      "id": "ff06b3a8157916ac",
-      "ticker": "NVDA",
-      "title": "Nvidia forms board committee to oversee national security, export controls",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTTFHVE42V3FIZzBXbWhKLVR3bWRrZ3dRWGpCRm45dlktYkpveDBveW1IRFc1aDltUERHLURBUFdSUW5KMVVaZ2w2NGRuQVhmZmtyb2ZpUGZuZncyVXR3cFYxX2FUcmFyQVRBSHVnbWFsVFFTQ1lPS0lTdmZUMDktbTBUbndQdzhxc2JnWVctSF96QXdVb2JUeUpqYURha25FMEZhU3VqbWFTZDA0Q3lqanRUaGdMQ2M?oc=5",
-      "source": "Reuters",
-      "score": 82,
-      "tier": "major",
-      "category": "regulatory"
-     },
-     {
-      "id": "94e80a393a2416ff",
-      "ticker": "NVDA",
-      "title": "Nvidia Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNkZtLTBmbWZlWWROT05ZbHdEZFZ4QmRUdm1LQmRwcG85UWdwZ3NmX0VjRlJOTHByTklNalprNnBydWdxRVpBQ0RMS0Q3cXp1ZVM4TUxUaFpIWXA3Um1ibG93MDhjRXBUcVZDQmFHR3ZkRjVtRHRsc0tYeXgxczhUeEJBZktacW52N2tCZ2Z4dXZqSzg1QzFwNFg2cU9DNjBaNk9xazZaTlFrZVBlSF85U1FyYkF4eGUta2RqaE9jTmlnQ2FYd1RNZUU1WXd4dDMtSTJWV083cllQM0E4R092dXNILUgwb1RXRXBVUEJfSEZLeGUzRVRyblNrUWhwWER3UC1jag?oc=5",
-      "source": "Benzinga",
-      "score": 78,
-      "tier": "major",
-      "category": "guidance"
-     },
-     {
-      "id": "92b1cc041be94eba",
-      "ticker": "NVDA",
-      "title": "Nvidia’s first post-Huang earnings loom large. Here’s what it could mean for AI.",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS2toNkdad3hPdVQ4cWZmZjhZUGt0dHpmakljdndjeXhvRm9XZW1ja1RUZnM3TThtRHRzczY3ekpIeElRVjZDWV9TWThKVmJZSVhMVzF5ekFDaFhTRzItM3Fnc1BXbXhvZmJuZDlKWnY1WmN4ek53WDJOeUtJbjlHY2JtRC1ZTmt2cV8xX2c4R1hScG5fNGFzd09YVVZMU2JGMXlxR2Z1eDFCTmRfVkxPUVR4WDBjOGtoN1pDaDNxTWdXU0FYRklJZE1rZjI?oc=5",
-      "source": "Investing.com",
-      "score": 78,
-      "tier": "major",
-      "category": "earnings"
-     },
-     {
-      "id": "f0bdc8d5a7fa84df",
-      "ticker": "NVDA",
-      "title": "Nvidia establishes committee to oversee national security after abrupt departure of CEO Jensen Huang",
-      "url": "https://finance.yahoo.com/technology/articles/nvidia-establishes-committee-oversee-national-115834618.html?.tsrc=rss",
-      "source": "News",
-      "score": 78,
-      "tier": "major",
-      "category": "leadership"
-     }
-    ],
-    "Tesla & SpaceX": [
-     {
-      "id": "6138144d7b43ab28",
-      "ticker": "TSLA",
-      "title": "Tesla stock tests 50-day SMA as Cybercab expansion supports long-term outlook",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaTJlckJsT25GVTdOTGVDeHptV3l2allVa2ZtMUdsb3N1Q09kZVAwQjFmQThXdUUyRlBUcTRMUzFydm5uSFVDdXdidm5XdkVwWXhMYXNtb1l1bl9KdTNNeFUxY1pQY0xnQ3kwblplU0haV2JVUFNFTlRkTm1NS3p2OUFhdkdVSkctcEE?oc=5",
-      "source": "Traders Union",
-      "score": 78,
-      "tier": "major",
-      "category": "guidance"
-     }
-    ],
-    "AI energy": [
-     {
-      "id": "0d077a4fa174bad5",
-      "ticker": "GEV",
-      "title": "Aegis Congratulates SEETEL on GE Vernova and SK On Partnership, and Receives First Payment on 14 Unit GGV Energy Order",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQblAyMnBySk9iU3R5bk5ramt0cTJRNWZBbkxpeTlVdUNic3NYWkVra3R1RVh4cUpjekRlb0k4ZEVGMTNmVEc5R2NTeWZUWEJYMFFDcWZ2a2ZKUVY2Vmx6QWZFa0Z4LVVYa1ZteFFYRC1pU0xvSjRhOFdVZUVjaHBLTFFxU1J4eWlCUWtaNDI5WDFTTkE0dVVQeTNB?oc=5",
-      "source": "Yahoo Finance",
-      "score": 78,
-      "tier": "major",
-      "category": "deals"
-     }
-    ],
-    "Big Tech": [
-     {
-      "id": "185e0b1041a64b24",
-      "ticker": "MSFT",
-      "title": "Bernstein Maintains Microsoft(MSFT.US) With Buy Rating, Raises Target Price to $722",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzZHSjhXallicmUwZVJ4TW41T2ZBTmZhMnlKVTlRb2txd3JTVVJOS2FqOFU2dDVSRWhqMzQtOFVuVkJvWFM1MFR1NTBFcE91WmVIVkoweXpBRXNsMlBTMFVhZzB3c1VzRkozZU5wR1hoV1NCOFdzaWREYVVzNDhYZi1GODdTY1gxME4xWGN2SWFlUUdkX25ncXVETnRFWUJzVDU5RlJQRktiSmF1OXcydjRQT3lkMTQ?oc=5",
-      "source": "Moomoo",
-      "score": 78,
-      "tier": "major",
-      "category": "guidance"
-     }
-    ]
-   },
-   "movers": [
-    {
-     "ticker": "QBTS",
-     "change_pct": -9.31,
-     "price": 8.67
-    },
-    {
-     "ticker": "IONQ",
-     "change_pct": -8.41,
-     "price": 26.45
-    },
-    {
-     "ticker": "TSM",
-     "change_pct": -6.34,
-     "price": 373.45
-    },
-    {
-     "ticker": "RGTI",
-     "change_pct": -5.82,
-     "price": 9.06
-    },
-    {
-     "ticker": "AMD",
-     "change_pct": -5.58,
-     "price": 504.28
-    },
-    {
-     "ticker": "ORCL",
-     "change_pct": -4.99,
-     "price": 119.09
-    },
-    {
-     "ticker": "GEV",
-     "change_pct": -4.93,
-     "price": 763.57
-    },
-    {
-     "ticker": "PLTR",
-     "change_pct": -4.52,
-     "price": 160.39
-    }
-   ],
-   "filings": [],
-   "counts": {
-    "stories": 877,
-    "major": 140
    }
   }
  ]
